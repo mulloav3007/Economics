@@ -1,9 +1,9 @@
 variable,modelo,model_key,N,RMSE,MAE,Periodo,nota
-IMACEC no minero,AR(1) de referencia,ar1,46,2.323750649956485,1.890401826260424,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
-IMACEC no minero,Corte INE + IVS real,m8p,46,0.9631246693956534,0.7823961140707609,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
-IMACEC no minero,Corte experimental,m4,46,1.1462476458842286,0.8876304707099932,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
+IMACEC no minero,AR(1) de referencia,ar1,46,2.3237506499564855,1.890401826260424,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
+IMACEC no minero,Corte INE + IVS real,m8p,46,0.9631246693956533,0.7823961140707606,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
+IMACEC no minero,Corte experimental,m4,46,1.1462476458842283,0.8876304707099929,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
 IMACEC no minero,Promedio móvil 3 meses,ma3,46,1.780639470004379,1.4665968505883151,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
 IMACEC total,AR(1) de referencia,ar1,46,2.2476342950064327,1.8064252940168266,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
 IMACEC total,Corte INE + IVS real,m8p,46,1.0152570587104404,0.7526899719258163,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
-IMACEC total,Corte experimental,m4,46,1.6012911873627482,1.359567503325567,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
+IMACEC total,Corte experimental,m4,46,1.601291187362748,1.3595675033255668,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
 IMACEC total,Promedio móvil 3 meses,ma3,46,1.9024058191039688,1.4994127116619984,2023-01 a 2026-10,Pseudo-OOS recursivo sobre ventana común; información final y sin reconstruir revisiones históricas.
