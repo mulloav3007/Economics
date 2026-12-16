@@ -1,4 +1,4 @@
 Periodo,target_key,variable,tipo,model_key,original_aa,desestacionalizado_mm,nota
-2026-11-01,total,IMACEC,Proyección,ar1,-1.3615565211066736,-0.41332444288948444,X-13 directo con días laborales chilenos y bisiesto; no equivale al ajuste indirecto BCCh.
-2026-11-01,minero,Minería implícita,Proyección,ar1,-6.09778976038229,-0.1314980187947623,Residuo aproximado total/no minero; m/m con factor estacional oficial t-12; mayor incertidumbre.
-2026-11-01,no_minero,IMACEC no minero,Proyección,ar1,-0.6678793329928683,-0.30090390648425114,"X-13 directo con días laborales chilenos, bisiesto y Semana Santa; no equivale al ajuste indirecto BCCh."
+2026-11-01,total,IMACEC,Proyección,ar1,-1.361556521106674,-0.41332444288948444,X-13 directo con días laborales chilenos y bisiesto; no equivale al ajuste indirecto BCCh.
+2026-11-01,minero,Minería implícita,Proyección,ar1,-6.097789760382292,-0.1314980187947623,Residuo aproximado total/no minero; m/m con factor estacional oficial t-12; mayor incertidumbre.
+2026-11-01,no_minero,IMACEC no minero,Proyección,ar1,-0.6678793329928686,-0.30090390648425114,"X-13 directo con días laborales chilenos, bisiesto y Semana Santa; no equivale al ajuste indirecto BCCh."
