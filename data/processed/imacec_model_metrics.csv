@@ -1,5 +1,7 @@
 variable,modelo,model_key,n,rmse,mae,nota
 IMACEC no minero,AR(1) de referencia,ar1,93,3.136789065390537,2.2107827021267705,Ajuste interno; no equivale a desempeño predictivo fuera de muestra.
+IMACEC no minero,Corte experimental,m4,94,1.2869735723960376,0.9673935748494836,Ajuste interno; no equivale a desempeño predictivo fuera de muestra.
 IMACEC no minero,Promedio móvil 3 meses,ma3,91,4.360220238752347,2.9201361604730707,Ajuste interno; no equivale a desempeño predictivo fuera de muestra.
 IMACEC total,AR(1) de referencia,ar1,93,2.94780130158391,2.086345542365723,Ajuste interno; no equivale a desempeño predictivo fuera de muestra.
+IMACEC total,Corte experimental,m4,94,1.3943415251469942,1.1256587858478968,Ajuste interno; no equivale a desempeño predictivo fuera de muestra.
 IMACEC total,Promedio móvil 3 meses,ma3,91,4.093188217473764,2.7721026925879793,Ajuste interno; no equivale a desempeño predictivo fuera de muestra.

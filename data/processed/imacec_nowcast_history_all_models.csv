@@ -1,561 +1,751 @@
-Periodo,target_key,variable,observed,fitted,model_key,modelo,corte,tipo
-2019-01-01,no_minero,IMACEC no minero,2.7341152560787396,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-02-01,no_minero,IMACEC no minero,1.6595585372416455,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-03-01,no_minero,IMACEC no minero,2.0466527540109025,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-04-01,no_minero,IMACEC no minero,1.854854981195575,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-05-01,no_minero,IMACEC no minero,2.3594432769310947,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-06-01,no_minero,IMACEC no minero,1.1635809008067488,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-07-01,no_minero,IMACEC no minero,3.699210497436334,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-08-01,no_minero,IMACEC no minero,3.367958748266986,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-09-01,no_minero,IMACEC no minero,3.484051165327595,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-10-01,no_minero,IMACEC no minero,-4.712059303855154,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-11-01,no_minero,IMACEC no minero,-4.351675091891083,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-12-01,no_minero,IMACEC no minero,1.228133832481304,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-01-01,no_minero,IMACEC no minero,1.0520356730939318,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-02-01,no_minero,IMACEC no minero,2.332493148386061,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-03-01,no_minero,IMACEC no minero,-4.6573727980858575,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-04-01,no_minero,IMACEC no minero,-16.253706219075205,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-05-01,no_minero,IMACEC no minero,-17.51663250266762,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-06-01,no_minero,IMACEC no minero,-15.45518696546634,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-07-01,no_minero,IMACEC no minero,-13.156314088362864,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-08-01,no_minero,IMACEC no minero,-12.018710106610374,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-09-01,no_minero,IMACEC no minero,-5.4415880935850485,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-10-01,no_minero,IMACEC no minero,-1.7617207822021141,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-11-01,no_minero,IMACEC no minero,1.0157142703611788,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-12-01,no_minero,IMACEC no minero,1.3347235420328785,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-01-01,no_minero,IMACEC no minero,-3.350273769976153,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-02-01,no_minero,IMACEC no minero,-1.3854611211324586,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-03-01,no_minero,IMACEC no minero,7.68507855505729,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-04-01,no_minero,IMACEC no minero,16.734270191563038,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-05-01,no_minero,IMACEC no minero,22.13975263630448,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-06-01,no_minero,IMACEC no minero,23.407318658335143,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-07-01,no_minero,IMACEC no minero,20.76463937480795,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-08-01,no_minero,IMACEC no minero,21.657203493350764,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-09-01,no_minero,IMACEC no minero,16.849040783117687,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-10-01,no_minero,IMACEC no minero,15.655913827209456,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-11-01,no_minero,IMACEC no minero,15.7452903795817,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-12-01,no_minero,IMACEC no minero,10.477766339800976,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-01-01,no_minero,IMACEC no minero,10.22222540329465,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-02-01,no_minero,IMACEC no minero,7.808978207744599,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-03-01,no_minero,IMACEC no minero,7.994692106551549,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-04-01,no_minero,IMACEC no minero,9.085282350398138,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-05-01,no_minero,IMACEC no minero,7.123730100359338,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-06-01,no_minero,IMACEC no minero,4.404975133900391,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-07-01,no_minero,IMACEC no minero,1.2528044069725075,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-08-01,no_minero,IMACEC no minero,2.5916980923111455,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-09-01,no_minero,IMACEC no minero,1.1620904191933956,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-10-01,no_minero,IMACEC no minero,-2.3643191172496913,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-11-01,no_minero,IMACEC no minero,-2.537906042892557,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-12-01,no_minero,IMACEC no minero,-1.3300179238098009,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-01-01,no_minero,IMACEC no minero,0.5845919328884674,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-02-01,no_minero,IMACEC no minero,0.5722515823792129,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-03-01,no_minero,IMACEC no minero,-0.06153635370935717,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-04-01,no_minero,IMACEC no minero,-0.628578866738827,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-05-01,no_minero,IMACEC no minero,0.765823394874432,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-06-01,no_minero,IMACEC no minero,-0.15502564733940183,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-07-01,no_minero,IMACEC no minero,2.330988389425115,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-08-01,no_minero,IMACEC no minero,-0.48439612663464526,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-09-01,no_minero,IMACEC no minero,-0.9565011146409841,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-10-01,no_minero,IMACEC no minero,3.136077145990246,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-11-01,no_minero,IMACEC no minero,2.167097326798406,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-12-01,no_minero,IMACEC no minero,0.7938512913761464,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-01-01,no_minero,IMACEC no minero,4.1128471186122395,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-02-01,no_minero,IMACEC no minero,4.628470622877567,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-03-01,no_minero,IMACEC no minero,-0.2650223798154494,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-04-01,no_minero,IMACEC no minero,4.2313298983302605,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-05-01,no_minero,IMACEC no minero,-0.21752102603829204,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-06-01,no_minero,IMACEC no minero,-1.2529263884246133,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-07-01,no_minero,IMACEC no minero,4.6495518840197425,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-08-01,no_minero,IMACEC no minero,1.5667466901213345,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-09-01,no_minero,IMACEC no minero,0.8477262615004033,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-10-01,no_minero,IMACEC no minero,2.9737865888798565,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-11-01,no_minero,IMACEC no minero,2.4453500701363318,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-12-01,no_minero,IMACEC no minero,5.8056759175583394,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-01-01,no_minero,IMACEC no minero,3.7667226031889323,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-02-01,no_minero,IMACEC no minero,1.2705337021299723,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-03-01,no_minero,IMACEC no minero,4.880608001916276,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-04-01,no_minero,IMACEC no minero,2.692860351031956,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-05-01,no_minero,IMACEC no minero,2.506905661515213,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-06-01,no_minero,IMACEC no minero,4.9721635080541615,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-07-01,no_minero,IMACEC no minero,2.240705074317506,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-08-01,no_minero,IMACEC no minero,1.3299898699509427,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-09-01,no_minero,IMACEC no minero,4.257546154405323,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-10-01,no_minero,IMACEC no minero,2.838327035510746,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-11-01,no_minero,IMACEC no minero,2.2056769858848746,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-12-01,no_minero,IMACEC no minero,2.6444701441954432,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-01-01,no_minero,IMACEC no minero,-0.8432962255164655,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-02-01,no_minero,IMACEC no minero,-0.2800518495744586,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-03-01,no_minero,IMACEC no minero,1.306154163844453,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-04-01,no_minero,IMACEC no minero,1.0301801677423894,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-05-01,no_minero,IMACEC no minero,0.3621820772311546,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-06-01,no_minero,IMACEC no minero,1.579816571679249,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-07-01,no_minero,IMACEC no minero,-0.5656205959393201,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-08-01,no_minero,IMACEC no minero,1.3476391917419006,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-09-01,no_minero,IMACEC no minero,2.083999127358771,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-10-01,no_minero,IMACEC no minero,-0.978024719086712,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-02-01,no_minero,IMACEC no minero,1.6595585372416455,2.661792152582751,ar1,AR(1) de referencia,proxy,Ajuste
-2019-03-01,no_minero,IMACEC no minero,2.0466527540109025,1.697948954243739,ar1,AR(1) de referencia,proxy,Ajuste
-2019-04-01,no_minero,IMACEC no minero,1.854854981195575,2.0451601543683724,ar1,AR(1) de referencia,proxy,Ajuste
-2019-05-01,no_minero,IMACEC no minero,2.3594432769310947,1.8731236526705495,ar1,AR(1) de referencia,proxy,Ajuste
-2019-06-01,no_minero,IMACEC no minero,1.1635809008067488,2.3257233044902184,ar1,AR(1) de referencia,proxy,Ajuste
-2019-07-01,no_minero,IMACEC no minero,3.699210497436334,1.2530727899372296,ar1,AR(1) de referencia,proxy,Ajuste
-2019-08-01,no_minero,IMACEC no minero,3.367958748266986,3.527451887267157,ar1,AR(1) de referencia,proxy,Ajuste
-2019-09-01,no_minero,IMACEC no minero,3.484051165327595,3.2303296043965966,ar1,AR(1) de referencia,proxy,Ajuste
-2019-10-01,no_minero,IMACEC no minero,-4.712059303855154,3.3344608099449635,ar1,AR(1) de referencia,proxy,Ajuste
-2019-11-01,no_minero,IMACEC no minero,-4.351675091891083,-4.017189586979864,ar1,AR(1) de referencia,proxy,Ajuste
-2019-12-01,no_minero,IMACEC no minero,1.228133832481304,-3.6939364115995574,ar1,AR(1) de referencia,proxy,Ajuste
-2020-01-01,no_minero,IMACEC no minero,1.0520356730939318,1.3109747164122671,ar1,AR(1) de referencia,proxy,Ajuste
-2020-02-01,no_minero,IMACEC no minero,2.332493148386061,1.153020268601244,ar1,AR(1) de referencia,proxy,Ajuste
-2020-03-01,no_minero,IMACEC no minero,-4.6573727980858575,2.301549896388872,ar1,AR(1) de referencia,proxy,Ajuste
-2020-04-01,no_minero,IMACEC no minero,-16.253706219075205,-3.968137530720138,ar1,AR(1) de referencia,proxy,Ajuste
-2020-05-01,no_minero,IMACEC no minero,-17.51663250266762,-14.369679764421834,ar1,AR(1) de referencia,proxy,Ajuste
-2020-06-01,no_minero,IMACEC no minero,-15.45518696546634,-15.502484470869959,ar1,AR(1) de referencia,proxy,Ajuste
-2020-07-01,no_minero,IMACEC no minero,-13.156314088362864,-13.653433392460588,ar1,AR(1) de referencia,proxy,Ajuste
-2020-08-01,no_minero,IMACEC no minero,-12.018710106610374,-11.591417542017485,ar1,AR(1) de referencia,proxy,Ajuste
-2020-09-01,no_minero,IMACEC no minero,-5.4415880935850485,-10.57102295418955,ar1,AR(1) de referencia,proxy,Ajuste
-2020-10-01,no_minero,IMACEC no minero,-1.7617207822021141,-4.671553707223432,ar1,AR(1) de referencia,proxy,Ajuste
-2020-11-01,no_minero,IMACEC no minero,1.0157142703611788,-1.370829774563144,ar1,AR(1) de referencia,proxy,Ajuste
-2020-12-01,no_minero,IMACEC no minero,1.3347235420328785,1.1204411256259132,ar1,AR(1) de referencia,proxy,Ajuste
-2021-01-01,no_minero,IMACEC no minero,-3.350273769976153,1.4065822955779332,ar1,AR(1) de referencia,proxy,Ajuste
-2021-02-01,no_minero,IMACEC no minero,-1.3854611211324586,-2.795711277443817,ar1,AR(1) de referencia,proxy,Ajuste
-2021-03-01,no_minero,IMACEC no minero,7.68507855505729,-1.033336826286014,ar1,AR(1) de referencia,proxy,Ajuste
-2021-04-01,no_minero,IMACEC no minero,16.734270191563038,7.1026487563280165,ar1,AR(1) de referencia,proxy,Ajuste
-2021-05-01,no_minero,IMACEC no minero,22.13975263630448,15.219485826363238,ar1,AR(1) de referencia,proxy,Ajuste
-2021-06-01,no_minero,IMACEC no minero,23.407318658335143,20.068031646953685,ar1,AR(1) de referencia,proxy,Ajuste
-2021-07-01,no_minero,IMACEC no minero,20.76463937480795,21.20499805120462,ar1,AR(1) de referencia,proxy,Ajuste
-2021-08-01,no_minero,IMACEC no minero,21.657203493350764,18.834598789660145,ar1,AR(1) de referencia,proxy,Ajuste
-2021-09-01,no_minero,IMACEC no minero,16.849040783117687,19.635200414179298,ar1,AR(1) de referencia,proxy,Ajuste
-2021-10-01,no_minero,IMACEC no minero,15.655913827209456,15.322431396476102,ar1,AR(1) de referencia,proxy,Ajuste
-2021-11-01,no_minero,IMACEC no minero,15.7452903795817,14.252234466851375,ar1,AR(1) de referencia,proxy,Ajuste
-2021-12-01,no_minero,IMACEC no minero,10.477766339800976,14.332402391526589,ar1,AR(1) de referencia,proxy,Ajuste
-2022-01-01,no_minero,IMACEC no minero,10.22222540329465,9.607600872138773,ar1,AR(1) de referencia,proxy,Ajuste
-2022-02-01,no_minero,IMACEC no minero,7.808978207744599,9.37838878009085,ar1,AR(1) de referencia,proxy,Ajuste
-2022-03-01,no_minero,IMACEC no minero,7.994692106551549,7.213782803908555,ar1,AR(1) de referencia,proxy,Ajuste
-2022-04-01,no_minero,IMACEC no minero,9.085282350398138,7.380362264130826,ar1,AR(1) de referencia,proxy,Ajuste
-2022-05-01,no_minero,IMACEC no minero,7.123730100359338,8.358587024424542,ar1,AR(1) de referencia,proxy,Ajuste
-2022-06-01,no_minero,IMACEC no minero,4.404975133900391,6.599137047291128,ar1,AR(1) de referencia,proxy,Ajuste
-2022-07-01,no_minero,IMACEC no minero,1.2528044069725075,4.160500317898406,ar1,AR(1) de referencia,proxy,Ajuste
-2022-08-01,no_minero,IMACEC no minero,2.5916980923111455,1.333103437033172,ar1,AR(1) de referencia,proxy,Ajuste
-2022-09-01,no_minero,IMACEC no minero,1.1620904191933956,2.534048486550229,ar1,AR(1) de referencia,proxy,Ajuste
-2022-10-01,no_minero,IMACEC no minero,-2.3643191172496913,1.2517358753378451,ar1,AR(1) de referencia,proxy,Ajuste
-2022-11-01,no_minero,IMACEC no minero,-2.537906042892557,-1.9113413142374616,ar1,AR(1) de referencia,proxy,Ajuste
-2022-12-01,no_minero,IMACEC no minero,-1.3300179238098009,-2.0670432652545494,ar1,AR(1) de referencia,proxy,Ajuste
-2023-01-01,no_minero,IMACEC no minero,0.5845919328884674,-0.9836060417710343,ar1,AR(1) de referencia,proxy,Ajuste
-2023-02-01,no_minero,IMACEC no minero,0.5722515823792129,0.7337381016340404,ar1,AR(1) de referencia,proxy,Ajuste
-2023-03-01,no_minero,IMACEC no minero,-0.06153635370935717,0.7226691997371387,ar1,AR(1) de referencia,proxy,Ajuste
-2023-04-01,no_minero,IMACEC no minero,-0.628578866738827,0.15418157997762844,ar1,AR(1) de referencia,proxy,Ajuste
-2023-05-01,no_minero,IMACEC no minero,0.765823394874432,-0.3544375182715467,ar1,AR(1) de referencia,proxy,Ajuste
-2023-06-01,no_minero,IMACEC no minero,-0.15502564733940183,0.8962969586008906,ar1,AR(1) de referencia,proxy,Ajuste
-2023-07-01,no_minero,IMACEC no minero,2.330988389425115,0.07032465720825151,ar1,AR(1) de referencia,proxy,Ajuste
-2023-08-01,no_minero,IMACEC no minero,-0.48439612663464526,2.300200175462817,ar1,AR(1) de referencia,proxy,Ajuste
-2023-09-01,no_minero,IMACEC no minero,-0.9565011146409841,-0.22511018642284483,ar1,AR(1) de referencia,proxy,Ajuste
-2023-10-01,no_minero,IMACEC no minero,3.136077145990246,-0.648573344406984,ar1,AR(1) de referencia,proxy,Ajuste
-2023-11-01,no_minero,IMACEC no minero,2.167097326798406,3.0223391826194552,ar1,AR(1) de referencia,proxy,Ajuste
-2023-12-01,no_minero,IMACEC no minero,0.7938512913761464,2.1531951051746154,ar1,AR(1) de referencia,proxy,Ajuste
-2024-01-01,no_minero,IMACEC no minero,4.1128471186122395,0.9214370902787818,ar1,AR(1) de referencia,proxy,Ajuste
-2024-02-01,no_minero,IMACEC no minero,4.628470622877567,3.8984707799094993,ar1,AR(1) de referencia,proxy,Ajuste
-2024-03-01,no_minero,IMACEC no minero,-0.2650223798154494,4.360968662783197,ar1,AR(1) de referencia,proxy,Ajuste
-2024-04-01,no_minero,IMACEC no minero,4.2313298983302605,-0.028338913153386408,ar1,AR(1) de referencia,proxy,Ajuste
-2024-05-01,no_minero,IMACEC no minero,-0.21752102603829204,4.004746064731227,ar1,AR(1) de referencia,proxy,Ajuste
-2024-06-01,no_minero,IMACEC no minero,-1.2529263884246133,0.014268290307736103,ar1,AR(1) de referencia,proxy,Ajuste
-2024-07-01,no_minero,IMACEC no minero,4.6495518840197425,-0.9144573865833047,ar1,AR(1) de referencia,proxy,Ajuste
-2024-08-01,no_minero,IMACEC no minero,1.5667466901213345,4.379877883495421,ar1,AR(1) de referencia,proxy,Ajuste
-2024-09-01,no_minero,IMACEC no minero,0.8477262615004033,1.6146996794460315,ar1,AR(1) de referencia,proxy,Ajuste
-2024-10-01,no_minero,IMACEC no minero,2.9737865888798565,0.9697612248774459,ar1,AR(1) de referencia,proxy,Ajuste
-2024-11-01,no_minero,IMACEC no minero,2.4453500701363318,2.876769714872065,ar1,AR(1) de referencia,proxy,Ajuste
-2024-12-01,no_minero,IMACEC no minero,5.8056759175583394,2.402778965555362,ar1,AR(1) de referencia,proxy,Ajuste
-2025-01-01,no_minero,IMACEC no minero,3.7667226031889323,5.416884368707651,ar1,AR(1) de referencia,proxy,Ajuste
-2025-02-01,no_minero,IMACEC no minero,1.2705337021299723,3.5880080987676606,ar1,AR(1) de referencia,proxy,Ajuste
-2025-03-01,no_minero,IMACEC no minero,4.880608001916276,1.349006050873194,ar1,AR(1) de referencia,proxy,Ajuste
-2025-04-01,no_minero,IMACEC no minero,2.692860351031956,4.587127872039723,ar1,AR(1) de referencia,proxy,Ajuste
-2025-05-01,no_minero,IMACEC no minero,2.506905661515213,2.6247878149517914,ar1,AR(1) de referencia,proxy,Ajuste
-2025-06-01,no_minero,IMACEC no minero,4.9721635080541615,2.4579923731216726,ar1,AR(1) de referencia,proxy,Ajuste
-2025-07-01,no_minero,IMACEC no minero,2.240705074317506,4.66925024893667,ar1,AR(1) de referencia,proxy,Ajuste
-2025-08-01,no_minero,IMACEC no minero,1.3299898699509427,2.2192189134554097,ar1,AR(1) de referencia,proxy,Ajuste
-2025-09-01,no_minero,IMACEC no minero,4.257546154405323,1.402336342284487,ar1,AR(1) de referencia,proxy,Ajuste
-2025-10-01,no_minero,IMACEC no minero,2.838327035510746,4.028261212569314,ar1,AR(1) de referencia,proxy,Ajuste
-2025-11-01,no_minero,IMACEC no minero,2.2056769858848746,2.7552668040660593,ar1,AR(1) de referencia,proxy,Ajuste
-2025-12-01,no_minero,IMACEC no minero,2.6444701441954432,2.187799832270801,ar1,AR(1) de referencia,proxy,Ajuste
-2026-01-01,no_minero,IMACEC no minero,-0.8432962255164655,2.581383338568203,ar1,AR(1) de referencia,proxy,Ajuste
-2026-02-01,no_minero,IMACEC no minero,-0.2800518495744586,-0.5470321595736026,ar1,AR(1) de referencia,proxy,Ajuste
-2026-03-01,no_minero,IMACEC no minero,1.306154163844453,-0.04181986948442121,ar1,AR(1) de referencia,proxy,Ajuste
-2026-04-01,no_minero,IMACEC no minero,1.0301801677423894,1.3809564720499865,ar1,AR(1) de referencia,proxy,Ajuste
-2026-05-01,no_minero,IMACEC no minero,0.3621820772311546,1.1334165754596264,ar1,AR(1) de referencia,proxy,Ajuste
-2026-06-01,no_minero,IMACEC no minero,1.579816571679249,0.534243535306396,ar1,AR(1) de referencia,proxy,Ajuste
-2026-07-01,no_minero,IMACEC no minero,-0.5656205959393201,1.6264229474893652,ar1,AR(1) de referencia,proxy,Ajuste
-2026-08-01,no_minero,IMACEC no minero,1.3476391917419006,-0.2979659518800011,ar1,AR(1) de referencia,proxy,Ajuste
-2026-09-01,no_minero,IMACEC no minero,2.083999127358771,1.4181672225584674,ar1,AR(1) de referencia,proxy,Ajuste
-2026-10-01,no_minero,IMACEC no minero,-0.978024719086712,2.0786586633841906,ar1,AR(1) de referencia,proxy,Ajuste
-2026-11-01,no_minero,IMACEC no minero,NA,-0.6678793329928683,ar1,AR(1) de referencia,proxy,Nowcast
-2019-04-01,no_minero,IMACEC no minero,1.854854981195575,2.146775515777096,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-05-01,no_minero,IMACEC no minero,2.3594432769310947,1.8536887574827077,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-06-01,no_minero,IMACEC no minero,1.1635809008067488,2.086983670712524,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-07-01,no_minero,IMACEC no minero,3.699210497436334,1.7926263863111396,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-08-01,no_minero,IMACEC no minero,3.367958748266986,2.4074115583913924,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-09-01,no_minero,IMACEC no minero,3.484051165327595,2.743583382170023,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-10-01,no_minero,IMACEC no minero,-4.712059303855154,3.517073470343638,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-11-01,no_minero,IMACEC no minero,-4.351675091891083,0.7133168699131422,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-12-01,no_minero,IMACEC no minero,1.228133832481304,-1.8598944101395476,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-01-01,no_minero,IMACEC no minero,1.0520356730939318,-2.6118668544216446,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-02-01,no_minero,IMACEC no minero,2.332493148386061,-0.6905018621052825,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-03-01,no_minero,IMACEC no minero,-4.6573727980858575,1.537554217987099,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-04-01,no_minero,IMACEC no minero,-16.253706219075205,-0.4242813255352882,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-05-01,no_minero,IMACEC no minero,-17.51663250266762,-6.1928619562583345,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-06-01,no_minero,IMACEC no minero,-15.45518696546634,-12.809237173276228,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-07-01,no_minero,IMACEC no minero,-13.156314088362864,-16.408508562403053,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-08-01,no_minero,IMACEC no minero,-12.018710106610374,-15.376044518832273,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-09-01,no_minero,IMACEC no minero,-5.4415880935850485,-13.543403720146527,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-10-01,no_minero,IMACEC no minero,-1.7617207822021141,-10.20553742951943,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-11-01,no_minero,IMACEC no minero,1.0157142703611788,-6.407339660799178,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-12-01,no_minero,IMACEC no minero,1.3347235420328785,-2.0625315351419946,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-01-01,no_minero,IMACEC no minero,-3.350273769976153,0.19623901006398103,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-02-01,no_minero,IMACEC no minero,-1.3854611211324586,-0.33327865252736527,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-03-01,no_minero,IMACEC no minero,7.68507855505729,-1.133670449691911,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-04-01,no_minero,IMACEC no minero,16.734270191563038,0.9831145546495595,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-05-01,no_minero,IMACEC no minero,22.13975263630448,7.677962541829291,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-06-01,no_minero,IMACEC no minero,23.407318658335143,15.519700460974937,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-07-01,no_minero,IMACEC no minero,20.76463937480795,20.760447162067553,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-08-01,no_minero,IMACEC no minero,21.657203493350764,22.10390355648252,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-09-01,no_minero,IMACEC no minero,16.849040783117687,21.94305384216462,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-10-01,no_minero,IMACEC no minero,15.655913827209456,19.756961217092133,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-11-01,no_minero,IMACEC no minero,15.7452903795817,18.05405270122597,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-12-01,no_minero,IMACEC no minero,10.477766339800976,16.083414996636282,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-01-01,no_minero,IMACEC no minero,10.22222540329465,13.959656848864043,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-02-01,no_minero,IMACEC no minero,7.808978207744599,12.148427374225776,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-03-01,no_minero,IMACEC no minero,7.994692106551549,9.502989983613409,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-04-01,no_minero,IMACEC no minero,9.085282350398138,8.675298572530266,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-05-01,no_minero,IMACEC no minero,7.123730100359338,8.296317554898094,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-06-01,no_minero,IMACEC no minero,4.404975133900391,8.067901519103009,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-07-01,no_minero,IMACEC no minero,1.2528044069725075,6.871329194885956,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-08-01,no_minero,IMACEC no minero,2.5916980923111455,4.260503213744079,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-09-01,no_minero,IMACEC no minero,1.1620904191933956,2.7498258777280142,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-10-01,no_minero,IMACEC no minero,-2.3643191172496913,1.6688643061590163,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-11-01,no_minero,IMACEC no minero,-2.537906042892557,0.4631564647516166,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-12-01,no_minero,IMACEC no minero,-1.3300179238098009,-1.2467115803162843,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-01-01,no_minero,IMACEC no minero,0.5845919328884674,-2.07741436131735,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-02-01,no_minero,IMACEC no minero,0.5722515823792129,-1.0944440112712968,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-03-01,no_minero,IMACEC no minero,-0.06153635370935717,-0.0577248028473735,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-04-01,no_minero,IMACEC no minero,-0.628578866738827,0.3651023871861077,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-05-01,no_minero,IMACEC no minero,0.765823394874432,-0.03928787935632375,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-06-01,no_minero,IMACEC no minero,-0.15502564733940183,0.02523605814208259,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-07-01,no_minero,IMACEC no minero,2.330988389425115,-0.00592703973459896,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-08-01,no_minero,IMACEC no minero,-0.48439612663464526,0.980595378986715,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-09-01,no_minero,IMACEC no minero,-0.9565011146409841,0.5638555384836893,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-10-01,no_minero,IMACEC no minero,3.136077145990246,0.2966970493831618,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-11-01,no_minero,IMACEC no minero,2.167097326798406,0.5650599682382055,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-12-01,no_minero,IMACEC no minero,0.7938512913761464,1.448891119382556,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-01-01,no_minero,IMACEC no minero,4.1128471186122395,2.0323419213882663,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-02-01,no_minero,IMACEC no minero,4.628470622877567,2.357931912262264,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-03-01,no_minero,IMACEC no minero,-0.2650223798154494,3.1783896776219844,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-04-01,no_minero,IMACEC no minero,4.2313298983302605,2.8254317872247854,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-05-01,no_minero,IMACEC no minero,-0.21752102603829204,2.8649260471307927,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-06-01,no_minero,IMACEC no minero,-1.2529263884246133,1.249595497492173,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-07-01,no_minero,IMACEC no minero,4.6495518840197425,0.9202941612891183,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-08-01,no_minero,IMACEC no minero,1.5667466901213345,1.059701489852279,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-09-01,no_minero,IMACEC no minero,0.8477262615004033,1.6544573952388213,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-10-01,no_minero,IMACEC no minero,2.9737865888798565,2.354674945213827,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-11-01,no_minero,IMACEC no minero,2.4453500701363318,1.7960865135005315,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-12-01,no_minero,IMACEC no minero,5.8056759175583394,2.088954306838864,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-01-01,no_minero,IMACEC no minero,3.7667226031889323,3.7416041921915095,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-02-01,no_minero,IMACEC no minero,1.2705337021299723,4.005916196961201,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-03-01,no_minero,IMACEC no minero,4.880608001916276,3.614310740959082,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-04-01,no_minero,IMACEC no minero,2.692860351031956,3.3059547690783937,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-05-01,no_minero,IMACEC no minero,2.506905661515213,2.948000685026068,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-06-01,no_minero,IMACEC no minero,4.9721635080541615,3.360124671487815,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-07-01,no_minero,IMACEC no minero,2.240705074317506,3.390643173533777,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-08-01,no_minero,IMACEC no minero,1.3299898699509427,3.2399247479622937,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-09-01,no_minero,IMACEC no minero,4.257546154405323,2.8476194841075366,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-10-01,no_minero,IMACEC no minero,2.838327035510746,2.609413699557924,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-11-01,no_minero,IMACEC no minero,2.2056769858848746,2.808621019955671,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-12-01,no_minero,IMACEC no minero,2.6444701441954432,3.1005167252669814,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-01-01,no_minero,IMACEC no minero,-0.8432962255164655,2.562824721863688,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-02-01,no_minero,IMACEC no minero,-0.2800518495744586,1.3356169681879508,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-03-01,no_minero,IMACEC no minero,1.306154163844453,0.5070406897015064,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-04-01,no_minero,IMACEC no minero,1.0301801677423894,0.060935362917842927,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-05-01,no_minero,IMACEC no minero,0.3621820772311546,0.685427494004128,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-06-01,no_minero,IMACEC no minero,1.579816571679249,0.899505469605999,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-07-01,no_minero,IMACEC no minero,-0.5656205959393201,0.9907262722175977,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-08-01,no_minero,IMACEC no minero,1.3476391917419006,0.45879268432369447,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-09-01,no_minero,IMACEC no minero,2.083999127358771,0.7872783891606098,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-10-01,no_minero,IMACEC no minero,-0.978024719086712,0.9553392410537839,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-11-01,no_minero,IMACEC no minero,NA,0.8178712000046532,ma3,Promedio móvil 3 meses,proxy,Nowcast
-2019-01-01,total,IMACEC total,1.9659919484973587,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-02-01,total,IMACEC total,0.4024410183006255,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-03-01,total,IMACEC total,1.347042473024107,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-04-01,total,IMACEC total,1.7820940125048201,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-05-01,total,IMACEC total,1.8589031828119662,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-06-01,total,IMACEC total,0.880313809166644,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-07-01,total,IMACEC total,2.7653306128001987,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-08-01,total,IMACEC total,3.1909427561596093,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-09-01,total,IMACEC total,2.7842901635932282,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-10-01,total,IMACEC total,-4.534436503098838,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-11-01,total,IMACEC total,-4.988669054665129,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-12-01,total,IMACEC total,0.9258849701172522,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-01-01,total,IMACEC total,0.9300521010913165,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-02-01,total,IMACEC total,2.7210597729153907,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-03-01,total,IMACEC total,-4.349724855185732,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-04-01,total,IMACEC total,-15.088301570672291,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-05-01,total,IMACEC total,-15.97711767892427,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-06-01,total,IMACEC total,-13.962357751796306,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-07-01,total,IMACEC total,-11.717591602160715,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-08-01,total,IMACEC total,-11.011337841146728,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-09-01,total,IMACEC total,-4.9506576054560885,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-10-01,total,IMACEC total,-1.3585290872647038,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-11-01,total,IMACEC total,1.012732990849563,NA,actual,IMACEC efectivo,oficial,Efectivo
-2020-12-01,total,IMACEC total,0.5689922284684901,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-01-01,total,IMACEC total,-3.4287687132994904,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-02-01,total,IMACEC total,-2.1666510508181247,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-03-01,total,IMACEC total,6.6327425250128025,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-04-01,total,IMACEC total,15.285035960989358,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-05-01,total,IMACEC total,19.551829417289813,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-06-01,total,IMACEC total,20.382431879961494,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-07-01,total,IMACEC total,17.42490393209195,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-08-01,total,IMACEC total,17.966595780594965,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-09-01,total,IMACEC total,13.463442930231295,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-10-01,total,IMACEC total,13.261557495479682,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-11-01,total,IMACEC total,13.33203729920507,NA,actual,IMACEC efectivo,oficial,Efectivo
-2021-12-01,total,IMACEC total,8.751161872273826,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-01-01,total,IMACEC total,7.209596697608389,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-02-01,total,IMACEC total,5.005438687016195,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-03-01,total,IMACEC total,5.669655027882148,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-04-01,total,IMACEC total,5.904856300445971,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-05-01,total,IMACEC total,5.588591818479638,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-06-01,total,IMACEC total,2.7970632563766307,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-07-01,total,IMACEC total,-0.43808421788794627,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-08-01,total,IMACEC total,0.6349071225385083,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-09-01,total,IMACEC total,0.17856372039597446,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-10-01,total,IMACEC total,-1.8790917978623423,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-11-01,total,IMACEC total,-2.866486420366976,NA,actual,IMACEC efectivo,oficial,Efectivo
-2022-12-01,total,IMACEC total,-1.2635246838221925,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-01-01,total,IMACEC total,1.359126237823327,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-02-01,total,IMACEC total,0.16342433643201648,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-03-01,total,IMACEC total,-1.4905514158231825,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-04-01,total,IMACEC total,-0.497119351657882,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-05-01,total,IMACEC total,-0.599359494821039,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-06-01,total,IMACEC total,0.02746104306026176,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-07-01,total,IMACEC total,2.915341321974929,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-08-01,total,IMACEC total,0.418336336923697,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-09-01,total,IMACEC total,0.9023618496374564,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-10-01,total,IMACEC total,2.3886867770460896,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-11-01,total,IMACEC total,2.281348596189936,NA,actual,IMACEC efectivo,oficial,Efectivo
-2023-12-01,total,IMACEC total,0.5421059316974342,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-01-01,total,IMACEC total,3.744961609875319,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-02-01,total,IMACEC total,5.836527826096916,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-03-01,total,IMACEC total,1.184659965776258,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-04-01,total,IMACEC total,3.8954766293294307,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-05-01,total,IMACEC total,0.3278935451245246,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-06-01,total,IMACEC total,-0.7129540412657787,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-07-01,total,IMACEC total,4.491494430948828,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-08-01,total,IMACEC total,2.2341186703822347,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-09-01,total,IMACEC total,0.5088925620504003,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-10-01,total,IMACEC total,2.893919855317506,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-11-01,total,IMACEC total,2.431240856349004,NA,actual,IMACEC efectivo,oficial,Efectivo
-2024-12-01,total,IMACEC total,6.790041427242954,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-01-01,total,IMACEC total,3.3277451570978167,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-02-01,total,IMACEC total,0.31195371691388196,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-03-01,total,IMACEC total,4.927883606216077,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-04-01,total,IMACEC total,3.8776905480138346,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-05-01,total,IMACEC total,3.933046812718355,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-06-01,total,IMACEC total,3.375601478984036,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-07-01,total,IMACEC total,1.5968501075468655,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-08-01,total,IMACEC total,0.2696093831863422,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-09-01,total,IMACEC total,3.2961209339912534,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-10-01,total,IMACEC total,2.0572659006846905,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-11-01,total,IMACEC total,1.3711953861016202,NA,actual,IMACEC efectivo,oficial,Efectivo
-2025-12-01,total,IMACEC total,1.2666989233431902,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-01-01,total,IMACEC total,-0.9404610854425344,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-02-01,total,IMACEC total,-0.3548233105457599,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-03-01,total,IMACEC total,0.1295548650719125,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-04-01,total,IMACEC total,-0.7703443280394628,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-05-01,total,IMACEC total,-1.3426776588870037,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-06-01,total,IMACEC total,2.3112314047016858,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-07-01,total,IMACEC total,-1.8995453233341064,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-08-01,total,IMACEC total,-1.323334787361241,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-09-01,total,IMACEC total,-0.06213719198756573,NA,actual,IMACEC efectivo,oficial,Efectivo
-2026-10-01,total,IMACEC total,-1.7423804979246338,NA,actual,IMACEC efectivo,oficial,Efectivo
-2019-02-01,total,IMACEC total,0.4024410183006255,1.9093141180480782,ar1,AR(1) de referencia,proxy,Ajuste
-2019-03-01,total,IMACEC total,1.347042473024107,0.5302258780472705,ar1,AR(1) de referencia,proxy,Ajuste
-2019-04-01,total,IMACEC total,1.7820940125048201,1.363386303165561,ar1,AR(1) de referencia,proxy,Ajuste
-2019-05-01,total,IMACEC total,1.8589031828119662,1.7471118667560013,ar1,AR(1) de referencia,proxy,Ajuste
-2019-06-01,total,IMACEC total,0.880313809166644,1.8148593391593955,ar1,AR(1) de referencia,proxy,Ajuste
-2019-07-01,total,IMACEC total,2.7653306128001987,0.9517207800500915,ar1,AR(1) de referencia,proxy,Ajuste
-2019-08-01,total,IMACEC total,3.1909427561596093,2.6143493877206154,ar1,AR(1) de referencia,proxy,Ajuste
-2019-09-01,total,IMACEC total,2.7842901635932282,2.9897491846652837,ar1,AR(1) de referencia,proxy,Ajuste
-2019-10-01,total,IMACEC total,-4.534436503098838,2.631072151929566,ar1,AR(1) de referencia,proxy,Ajuste
-2019-11-01,total,IMACEC total,-4.988669054665129,-3.824214774058429,ar1,AR(1) de referencia,proxy,Ajuste
-2019-12-01,total,IMACEC total,0.9258849701172522,-4.22485843586215,ar1,AR(1) de referencia,proxy,Ajuste
-2020-01-01,total,IMACEC total,0.9300521010913165,0.991915602576442,ar1,AR(1) de referencia,proxy,Ajuste
-2020-02-01,total,IMACEC total,2.7210597729153907,0.9955911088934328,ar1,AR(1) de referencia,proxy,Ajuste
-2020-03-01,total,IMACEC total,-4.349724855185732,2.5753014785793282,ar1,AR(1) de referencia,proxy,Ajuste
-2020-04-01,total,IMACEC total,-15.088301570672291,-3.6612948099507796,ar1,AR(1) de referencia,proxy,Ajuste
-2020-05-01,total,IMACEC total,-15.97711767892427,-13.132968918328318,ar1,AR(1) de referencia,proxy,Ajuste
-2020-06-01,total,IMACEC total,-13.962357751796306,-13.91692537202654,ar1,AR(1) de referencia,proxy,Ajuste
-2020-07-01,total,IMACEC total,-11.717591602160715,-12.139860315643983,ar1,AR(1) de referencia,proxy,Ajuste
-2020-08-01,total,IMACEC total,-11.011337841146728,-10.15992442821829,ar1,AR(1) de referencia,proxy,Ajuste
-2020-09-01,total,IMACEC total,-4.9506576054560885,-9.536992205506376,ar1,AR(1) de referencia,proxy,Ajuste
-2020-10-01,total,IMACEC total,-1.3585290872647038,-4.1913314546956455,ar1,AR(1) de referencia,proxy,Ajuste
-2020-11-01,total,IMACEC total,1.012732990849563,-1.0229906604588066,ar1,AR(1) de referencia,proxy,Ajuste
-2020-12-01,total,IMACEC total,0.5689922284684901,1.068517574246278,ar1,AR(1) de referencia,proxy,Ajuste
-2021-01-01,total,IMACEC total,-3.4287687132994904,0.6771279142166355,ar1,AR(1) de referencia,proxy,Ajuste
-2021-02-01,total,IMACEC total,-2.1666510508181247,-2.8489901000095283,ar1,AR(1) de referencia,proxy,Ajuste
-2021-03-01,total,IMACEC total,6.6327425250128025,-1.735773004096731,ar1,AR(1) de referencia,proxy,Ajuste
-2021-04-01,total,IMACEC total,15.285035960989358,6.025496530014441,ar1,AR(1) de referencia,proxy,Ajuste
-2021-05-01,total,IMACEC total,19.551829417289813,13.657020323799703,ar1,AR(1) de referencia,proxy,Ajuste
-2021-06-01,total,IMACEC total,20.382431879961494,17.42043126517273,ar1,AR(1) de referencia,proxy,Ajuste
-2021-07-01,total,IMACEC total,17.42490393209195,18.153041931230213,ar1,AR(1) de referencia,proxy,Ajuste
-2021-08-01,total,IMACEC total,17.966595780594965,15.544433581090054,ar1,AR(1) de referencia,proxy,Ajuste
-2021-09-01,total,IMACEC total,13.463442930231295,16.022218374375175,ar1,AR(1) de referencia,proxy,Ajuste
-2021-10-01,total,IMACEC total,13.261557495479682,12.050332957069804,ar1,AR(1) de referencia,proxy,Ajuste
-2021-11-01,total,IMACEC total,13.33203729920507,11.872265314042423,ar1,AR(1) de referencia,proxy,Ajuste
-2021-12-01,total,IMACEC total,8.751161872273826,11.934430138096486,ar1,AR(1) de referencia,proxy,Ajuste
-2022-01-01,total,IMACEC total,7.209596697608389,7.893991602848602,ar1,AR(1) de referencia,proxy,Ajuste
-2022-02-01,total,IMACEC total,5.005438687016195,6.5342953099313,ar1,AR(1) de referencia,proxy,Ajuste
-2022-03-01,total,IMACEC total,5.669655027882148,4.5901767444242605,ar1,AR(1) de referencia,proxy,Ajuste
-2022-04-01,total,IMACEC total,5.904856300445971,5.176030986082604,ar1,AR(1) de referencia,proxy,Ajuste
-2022-05-01,total,IMACEC total,5.588591818479638,5.383483971950598,ar1,AR(1) de referencia,proxy,Ajuste
-2022-06-01,total,IMACEC total,2.7970632563766307,5.1045313523804525,ar1,AR(1) de referencia,proxy,Ajuste
-2022-07-01,total,IMACEC total,-0.43808421788794627,2.6423383164694143,ar1,AR(1) de referencia,proxy,Ajuste
-2022-08-01,total,IMACEC total,0.6349071225385083,-0.2111369047472177,ar1,AR(1) de referencia,proxy,Ajuste
-2022-09-01,total,IMACEC total,0.17856372039597446,0.7352663819168361,ar1,AR(1) de referencia,proxy,Ajuste
-2022-10-01,total,IMACEC total,-1.8790917978623423,0.3327609008721337,ar1,AR(1) de referencia,proxy,Ajuste
-2022-11-01,total,IMACEC total,-2.866486420366976,-1.4821390633047677,ar1,AR(1) de referencia,proxy,Ajuste
-2022-12-01,total,IMACEC total,-1.2635246838221925,-2.3530440564442245,ar1,AR(1) de referencia,proxy,Ajuste
-2023-01-01,total,IMACEC total,1.359126237823327,-0.9391945697747799,ar1,AR(1) de referencia,proxy,Ajuste
-2023-02-01,total,IMACEC total,0.16342433643201648,1.3740444644110301,ar1,AR(1) de referencia,proxy,Ajuste
-2023-03-01,total,IMACEC total,-1.4905514158231825,0.3194076125446955,ar1,AR(1) de referencia,proxy,Ajuste
-2023-04-01,total,IMACEC total,-0.497119351657882,-1.1394374209807754,ar1,AR(1) de referencia,proxy,Ajuste
-2023-05-01,total,IMACEC total,-0.599359494821039,-0.2632072640534854,ar1,AR(1) de referencia,proxy,Ajuste
-2023-06-01,total,IMACEC total,0.02746104306026176,-0.3533854452493917,ar1,AR(1) de referencia,proxy,Ajuste
-2023-07-01,total,IMACEC total,2.915341321974929,0.19948482951314186,ar1,AR(1) de referencia,proxy,Ajuste
-2023-08-01,total,IMACEC total,0.418336336923697,2.7466623177964022,ar1,AR(1) de referencia,proxy,Ajuste
-2023-09-01,total,IMACEC total,0.9023618496374564,0.544245918303577,ar1,AR(1) de referencia,proxy,Ajuste
-2023-10-01,total,IMACEC total,2.3886867770460896,0.9711676638970623,ar1,AR(1) de referencia,proxy,Ajuste
-2023-11-01,total,IMACEC total,2.281348596189936,2.2821407755637146,ar1,AR(1) de referencia,proxy,Ajuste
-2023-12-01,total,IMACEC total,0.5421059316974342,2.187466006700781,ar1,AR(1) de referencia,proxy,Ajuste
-2024-01-01,total,IMACEC total,3.744961609875319,0.6534135759254809,ar1,AR(1) de referencia,proxy,Ajuste
-2024-02-01,total,IMACEC total,5.836527826096916,3.4784066828907676,ar1,AR(1) de referencia,proxy,Ajuste
-2024-03-01,total,IMACEC total,1.184659965776258,5.323216670379474,ar1,AR(1) de referencia,proxy,Ajuste
-2024-04-01,total,IMACEC total,3.8954766293294307,1.2201611598060305,ar1,AR(1) de referencia,proxy,Ajuste
-2024-05-01,total,IMACEC total,0.3278935451245246,3.6111644263475413,ar1,AR(1) de referencia,proxy,Ajuste
-2024-06-01,total,IMACEC total,-0.7129540412657787,0.4644732750501934,ar1,AR(1) de referencia,proxy,Ajuste
-2024-07-01,total,IMACEC total,4.491494430948828,-0.4535784738899456,ar1,AR(1) de referencia,proxy,Ajuste
-2024-08-01,total,IMACEC total,2.2341186703822347,4.136865972213414,ar1,AR(1) de referencia,proxy,Ajuste
-2024-09-01,total,IMACEC total,0.5088925620504003,2.1458081150391926,ar1,AR(1) de referencia,proxy,Ajuste
-2024-10-01,total,IMACEC total,2.893919855317506,0.6241186123867744,ar1,AR(1) de referencia,proxy,Ajuste
-2024-11-01,total,IMACEC total,2.431240856349004,2.727768086607461,ar1,AR(1) de referencia,proxy,Ajuste
-2024-12-01,total,IMACEC total,6.790041427242954,2.3196744619933134,ar1,AR(1) de referencia,proxy,Ajuste
-2025-01-01,total,IMACEC total,3.3277451570978167,6.164237815661813,ar1,AR(1) de referencia,proxy,Ajuste
-2025-02-01,total,IMACEC total,0.31195371691388196,3.110412080061994,ar1,AR(1) de referencia,proxy,Ajuste
-2025-03-01,total,IMACEC total,4.927883606216077,0.45041397630374036,ar1,AR(1) de referencia,proxy,Ajuste
-2025-04-01,total,IMACEC total,3.8776905480138346,4.521771361639385,ar1,AR(1) de referencia,proxy,Ajuste
-2025-05-01,total,IMACEC total,3.933046812718355,3.5954766894760914,ar1,AR(1) de referencia,proxy,Ajuste
-2025-06-01,total,IMACEC total,3.375601478984036,3.6443022008105834,ar1,AR(1) de referencia,proxy,Ajuste
-2025-07-01,total,IMACEC total,1.5968501075468655,3.152622467615327,ar1,AR(1) de referencia,proxy,Ajuste
-2025-08-01,total,IMACEC total,0.2696093831863422,1.5837224395710496,ar1,AR(1) de referencia,proxy,Ajuste
-2025-09-01,total,IMACEC total,3.2961209339912534,0.4130652903437813,ar1,AR(1) de referencia,proxy,Ajuste
-2025-10-01,total,IMACEC total,2.0572659006846905,3.0825187806861076,ar1,AR(1) de referencia,proxy,Ajuste
-2025-11-01,total,IMACEC total,1.3711953861016202,1.9898198640707596,ar1,AR(1) de referencia,proxy,Ajuste
-2025-12-01,total,IMACEC total,1.2666989233431902,1.3846897335455162,ar1,AR(1) de referencia,proxy,Ajuste
-2026-01-01,total,IMACEC total,-0.9404610854425344,1.2925214260547582,ar1,AR(1) de referencia,proxy,Ajuste
-2026-02-01,total,IMACEC total,-0.3548233105457599,-0.6542449715920897,ar1,AR(1) de referencia,proxy,Ajuste
-2026-03-01,total,IMACEC total,0.1295548650719125,-0.1376988504121674,ar1,AR(1) de referencia,proxy,Ajuste
-2026-04-01,total,IMACEC total,-0.7703443280394628,0.2895339520545403,ar1,AR(1) de referencia,proxy,Ajuste
-2026-05-01,total,IMACEC total,-1.3426776588870037,-0.5041980399375339,ar1,AR(1) de referencia,proxy,Ajuste
-2026-06-01,total,IMACEC total,2.3112314047016858,-1.0090093324184397,ar1,AR(1) de referencia,proxy,Ajuste
-2026-07-01,total,IMACEC total,-1.8995453233341064,2.2138233379528973,ar1,AR(1) de referencia,proxy,Ajuste
-2026-08-01,total,IMACEC total,-1.323334787361241,-1.5001795478837496,ar1,AR(1) de referencia,proxy,Ajuste
-2026-09-01,total,IMACEC total,-0.06213719198756573,-0.9919484704191,ar1,AR(1) de referencia,proxy,Ajuste
-2026-10-01,total,IMACEC total,-1.7423804979246338,0.12045710493256825,ar1,AR(1) de referencia,proxy,Ajuste
-2026-11-01,total,IMACEC total,NA,-1.3615565211066736,ar1,AR(1) de referencia,proxy,Nowcast
-2019-04-01,total,IMACEC total,1.7820940125048201,1.2384918132740304,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-05-01,total,IMACEC total,1.8589031828119662,1.1771925012765176,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-06-01,total,IMACEC total,0.880313809166644,1.6626798894469645,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-07-01,total,IMACEC total,2.7653306128001987,1.5071036681611434,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-08-01,total,IMACEC total,3.1909427561596093,1.8348492015929363,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-09-01,total,IMACEC total,2.7842901635932282,2.278862392708817,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-10-01,total,IMACEC total,-4.534436503098838,2.9135211775176786,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-11-01,total,IMACEC total,-4.988669054665129,0.480265472218,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2019-12-01,total,IMACEC total,0.9258849701172522,-2.2462717980569127,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-01-01,total,IMACEC total,0.9300521010913165,-2.8657401958822377,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-02-01,total,IMACEC total,2.7210597729153907,-1.0442439944855202,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-03-01,total,IMACEC total,-4.349724855185732,1.5256656147079866,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-04-01,total,IMACEC total,-15.088301570672291,-0.23287099372634165,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-05-01,total,IMACEC total,-15.97711767892427,-5.572322217647543,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-06-01,total,IMACEC total,-13.962357751796306,-11.805048034927431,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-07-01,total,IMACEC total,-11.717591602160715,-15.00925900046429,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-08-01,total,IMACEC total,-11.011337841146728,-13.885689010960428,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-09-01,total,IMACEC total,-4.9506576054560885,-12.230429065034583,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-10-01,total,IMACEC total,-1.3585290872647038,-9.22652901625451,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-11-01,total,IMACEC total,1.012732990849563,-5.77350817795584,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2020-12-01,total,IMACEC total,0.5689922284684901,-1.7654845672904098,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-01-01,total,IMACEC total,-3.4287687132994904,0.07439871068444977,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-02-01,total,IMACEC total,-2.1666510508181247,-0.6156811646604791,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-03-01,total,IMACEC total,6.6327425250128025,-1.675475845216375,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-04-01,total,IMACEC total,15.285035960989358,0.34577425363172914,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-05-01,total,IMACEC total,19.551829417289813,6.583709145061345,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-06-01,total,IMACEC total,20.382431879961494,13.823202634430658,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-07-01,total,IMACEC total,17.42490393209195,18.40643241941356,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-08-01,total,IMACEC total,17.966595780594965,19.11972174311442,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-09-01,total,IMACEC total,13.463442930231295,18.591310530882804,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-10-01,total,IMACEC total,13.261557495479682,16.284980880972736,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-11-01,total,IMACEC total,13.33203729920507,14.897198735435316,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2021-12-01,total,IMACEC total,8.751161872273826,13.352345908305347,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-01-01,total,IMACEC total,7.209596697608389,11.781585555652859,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-02-01,total,IMACEC total,5.005438687016195,9.764265289695762,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-03-01,total,IMACEC total,5.669655027882148,6.988732418966137,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-04-01,total,IMACEC total,5.904856300445971,5.961563470835578,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-05-01,total,IMACEC total,5.588591818479638,5.526650005114771,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-06-01,total,IMACEC total,2.7970632563766307,5.721034382269252,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-07-01,total,IMACEC total,-0.43808421788794627,4.7635037917674135,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-08-01,total,IMACEC total,0.6349071225385083,2.6491902856561076,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-09-01,total,IMACEC total,0.17856372039597446,0.9979620536757309,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-10-01,total,IMACEC total,-1.8790917978623423,0.12512887501551218,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-11-01,total,IMACEC total,-2.866486420366976,-0.35520698497595316,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2022-12-01,total,IMACEC total,-1.2635246838221925,-1.522338165944448,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-01-01,total,IMACEC total,1.359126237823327,-2.003034300683837,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-02-01,total,IMACEC total,0.16342433643201648,-0.9236282887886138,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-03-01,total,IMACEC total,-1.4905514158231825,0.08634196347771701,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-04-01,total,IMACEC total,-0.497119351657882,0.010666386144053686,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-05-01,total,IMACEC total,-0.599359494821039,-0.608082143683016,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-06-01,total,IMACEC total,0.02746104306026176,-0.8623434207673678,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-07-01,total,IMACEC total,2.915341321974929,-0.3563392678062198,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-08-01,total,IMACEC total,0.418336336923697,0.7811476234047173,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-09-01,total,IMACEC total,0.9023618496374564,1.1203795673196293,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-10-01,total,IMACEC total,2.3886867770460896,1.4120131695120275,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-11-01,total,IMACEC total,2.281348596189936,1.2364616545357476,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2023-12-01,total,IMACEC total,0.5421059316974342,1.8574657409578272,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-01-01,total,IMACEC total,3.744961609875319,1.73738043497782,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-02-01,total,IMACEC total,5.836527826096916,2.1894720459208963,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-03-01,total,IMACEC total,1.184659965776258,3.374531789223223,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-04-01,total,IMACEC total,3.8954766293294307,3.5887164672494976,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-05-01,total,IMACEC total,0.3278935451245246,3.638888140400868,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-06-01,total,IMACEC total,-0.7129540412657787,1.8026767134100712,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-07-01,total,IMACEC total,4.491494430948828,1.1701387110627255,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-08-01,total,IMACEC total,2.2341186703822347,1.368811311602525,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-09-01,total,IMACEC total,0.5088925620504003,2.004219686688428,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-10-01,total,IMACEC total,2.893919855317506,2.411501887793821,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-11-01,total,IMACEC total,2.431240856349004,1.878977029250047,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2024-12-01,total,IMACEC total,6.790041427242954,1.9446844245723034,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-01-01,total,IMACEC total,3.3277451570978167,4.038400712969821,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-02-01,total,IMACEC total,0.31195371691388196,4.183009146896591,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-03-01,total,IMACEC total,4.927883606216077,3.476580100418218,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-04-01,total,IMACEC total,3.8776905480138346,2.855860826742592,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-05-01,total,IMACEC total,3.933046812718355,3.0391759570479313,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-06-01,total,IMACEC total,3.375601478984036,4.246206988982755,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-07-01,total,IMACEC total,1.5968501075468655,3.7287796132387414,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-08-01,total,IMACEC total,0.2696093831863422,2.9684994664164193,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-09-01,total,IMACEC total,3.2961209339912534,1.7473536565724146,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-10-01,total,IMACEC total,2.0572659006846905,1.7208601415748204,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-11-01,total,IMACEC total,1.3711953861016202,1.874332072620762,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2025-12-01,total,IMACEC total,1.2666989233431902,2.241527406925855,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-01-01,total,IMACEC total,-0.9404610854425344,1.5650534033765002,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-02-01,total,IMACEC total,-0.3548233105457599,0.5658110746674253,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-03-01,total,IMACEC total,0.1295548650719125,-0.009528490881701343,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-04-01,total,IMACEC total,-0.7703443280394628,-0.3885765103054606,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-05-01,total,IMACEC total,-1.3426776588870037,-0.3318709245044367,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-06-01,total,IMACEC total,2.3112314047016858,-0.6611557072848514,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-07-01,total,IMACEC total,-1.8995453233341064,0.06606980592507306,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-08-01,total,IMACEC total,-1.323334787361241,-0.31033052583980814,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-09-01,total,IMACEC total,-0.06213719198756573,-0.30388290199788726,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-10-01,total,IMACEC total,-1.7423804979246338,-1.095005767560971,ma3,Promedio móvil 3 meses,proxy,Ajuste
-2026-11-01,total,IMACEC total,NA,-1.0426174924244802,ma3,Promedio móvil 3 meses,proxy,Nowcast
+Periodo,target_key,variable,observed,fitted,model_key,modelo,corte,tipo,fit_timestamp,estimation_end
+2019-01-01,no_minero,IMACEC no minero,2.7341152560787396,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-02-01,no_minero,IMACEC no minero,1.6595585372416455,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-03-01,no_minero,IMACEC no minero,2.0466527540109025,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-04-01,no_minero,IMACEC no minero,1.854854981195575,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-05-01,no_minero,IMACEC no minero,2.3594432769310947,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-06-01,no_minero,IMACEC no minero,1.1635809008067488,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-07-01,no_minero,IMACEC no minero,3.699210497436334,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-08-01,no_minero,IMACEC no minero,3.367958748266986,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-09-01,no_minero,IMACEC no minero,3.484051165327595,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-10-01,no_minero,IMACEC no minero,-4.712059303855154,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-11-01,no_minero,IMACEC no minero,-4.351675091891083,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-12-01,no_minero,IMACEC no minero,1.228133832481304,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-01-01,no_minero,IMACEC no minero,1.0520356730939318,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-02-01,no_minero,IMACEC no minero,2.332493148386061,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-03-01,no_minero,IMACEC no minero,-4.6573727980858575,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-04-01,no_minero,IMACEC no minero,-16.253706219075205,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-05-01,no_minero,IMACEC no minero,-17.51663250266762,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-06-01,no_minero,IMACEC no minero,-15.45518696546634,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-07-01,no_minero,IMACEC no minero,-13.156314088362864,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-08-01,no_minero,IMACEC no minero,-12.018710106610374,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-09-01,no_minero,IMACEC no minero,-5.4415880935850485,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-10-01,no_minero,IMACEC no minero,-1.7617207822021141,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-11-01,no_minero,IMACEC no minero,1.0157142703611788,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-12-01,no_minero,IMACEC no minero,1.3347235420328785,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-01-01,no_minero,IMACEC no minero,-3.350273769976153,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-02-01,no_minero,IMACEC no minero,-1.3854611211324586,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-03-01,no_minero,IMACEC no minero,7.68507855505729,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-04-01,no_minero,IMACEC no minero,16.734270191563038,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-05-01,no_minero,IMACEC no minero,22.13975263630448,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-06-01,no_minero,IMACEC no minero,23.407318658335143,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-07-01,no_minero,IMACEC no minero,20.76463937480795,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-08-01,no_minero,IMACEC no minero,21.657203493350764,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-09-01,no_minero,IMACEC no minero,16.849040783117687,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-10-01,no_minero,IMACEC no minero,15.655913827209456,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-11-01,no_minero,IMACEC no minero,15.7452903795817,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-12-01,no_minero,IMACEC no minero,10.477766339800976,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-01-01,no_minero,IMACEC no minero,10.22222540329465,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-02-01,no_minero,IMACEC no minero,7.808978207744599,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-03-01,no_minero,IMACEC no minero,7.994692106551549,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-04-01,no_minero,IMACEC no minero,9.085282350398138,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-05-01,no_minero,IMACEC no minero,7.123730100359338,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-06-01,no_minero,IMACEC no minero,4.404975133900391,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-07-01,no_minero,IMACEC no minero,1.2528044069725075,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-08-01,no_minero,IMACEC no minero,2.5916980923111455,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-09-01,no_minero,IMACEC no minero,1.1620904191933956,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-10-01,no_minero,IMACEC no minero,-2.3643191172496913,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-11-01,no_minero,IMACEC no minero,-2.537906042892557,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-12-01,no_minero,IMACEC no minero,-1.3300179238098009,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-01-01,no_minero,IMACEC no minero,0.5845919328884674,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-02-01,no_minero,IMACEC no minero,0.5722515823792129,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-03-01,no_minero,IMACEC no minero,-0.06153635370935717,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-04-01,no_minero,IMACEC no minero,-0.628578866738827,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-05-01,no_minero,IMACEC no minero,0.765823394874432,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-06-01,no_minero,IMACEC no minero,-0.15502564733940183,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-07-01,no_minero,IMACEC no minero,2.330988389425115,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-08-01,no_minero,IMACEC no minero,-0.48439612663464526,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-09-01,no_minero,IMACEC no minero,-0.9565011146409841,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-10-01,no_minero,IMACEC no minero,3.136077145990246,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-11-01,no_minero,IMACEC no minero,2.167097326798406,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-12-01,no_minero,IMACEC no minero,0.7938512913761464,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-01-01,no_minero,IMACEC no minero,4.1128471186122395,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-02-01,no_minero,IMACEC no minero,4.628470622877567,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-03-01,no_minero,IMACEC no minero,-0.2650223798154494,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-04-01,no_minero,IMACEC no minero,4.2313298983302605,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-05-01,no_minero,IMACEC no minero,-0.21752102603829204,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-06-01,no_minero,IMACEC no minero,-1.2529263884246133,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-07-01,no_minero,IMACEC no minero,4.6495518840197425,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-08-01,no_minero,IMACEC no minero,1.5667466901213345,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-09-01,no_minero,IMACEC no minero,0.8477262615004033,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-10-01,no_minero,IMACEC no minero,2.9737865888798565,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-11-01,no_minero,IMACEC no minero,2.4453500701363318,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-12-01,no_minero,IMACEC no minero,5.8056759175583394,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-01-01,no_minero,IMACEC no minero,3.7667226031889323,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-02-01,no_minero,IMACEC no minero,1.2705337021299723,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-03-01,no_minero,IMACEC no minero,4.880608001916276,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-04-01,no_minero,IMACEC no minero,2.692860351031956,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-05-01,no_minero,IMACEC no minero,2.506905661515213,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-06-01,no_minero,IMACEC no minero,4.9721635080541615,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-07-01,no_minero,IMACEC no minero,2.240705074317506,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-08-01,no_minero,IMACEC no minero,1.3299898699509427,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-09-01,no_minero,IMACEC no minero,4.257546154405323,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-10-01,no_minero,IMACEC no minero,2.838327035510746,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-11-01,no_minero,IMACEC no minero,2.2056769858848746,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-12-01,no_minero,IMACEC no minero,2.6444701441954432,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-01-01,no_minero,IMACEC no minero,-0.8432962255164655,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-02-01,no_minero,IMACEC no minero,-0.2800518495744586,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-03-01,no_minero,IMACEC no minero,1.306154163844453,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-04-01,no_minero,IMACEC no minero,1.0301801677423894,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-05-01,no_minero,IMACEC no minero,0.3621820772311546,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-06-01,no_minero,IMACEC no minero,1.579816571679249,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-07-01,no_minero,IMACEC no minero,-0.5656205959393201,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-08-01,no_minero,IMACEC no minero,1.3476391917419006,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-09-01,no_minero,IMACEC no minero,2.083999127358771,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-10-01,no_minero,IMACEC no minero,-0.978024719086712,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-02-01,no_minero,IMACEC no minero,1.6595585372416455,2.6617921525827506,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-03-01,no_minero,IMACEC no minero,2.0466527540109025,1.6979489542437383,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-04-01,no_minero,IMACEC no minero,1.854854981195575,2.0451601543683715,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-05-01,no_minero,IMACEC no minero,2.3594432769310947,1.8731236526705488,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-06-01,no_minero,IMACEC no minero,1.1635809008067488,2.325723304490218,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-07-01,no_minero,IMACEC no minero,3.699210497436334,1.253072789937229,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-08-01,no_minero,IMACEC no minero,3.367958748266986,3.5274518872671563,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-09-01,no_minero,IMACEC no minero,3.484051165327595,3.2303296043965957,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-10-01,no_minero,IMACEC no minero,-4.712059303855154,3.3344608099449626,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-11-01,no_minero,IMACEC no minero,-4.351675091891083,-4.017189586979865,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-12-01,no_minero,IMACEC no minero,1.228133832481304,-3.6939364115995574,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-01-01,no_minero,IMACEC no minero,1.0520356730939318,1.3109747164122665,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-02-01,no_minero,IMACEC no minero,2.332493148386061,1.1530202686012434,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-03-01,no_minero,IMACEC no minero,-4.6573727980858575,2.3015498963888716,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-04-01,no_minero,IMACEC no minero,-16.253706219075205,-3.9681375307201385,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-05-01,no_minero,IMACEC no minero,-17.51663250266762,-14.369679764421832,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-06-01,no_minero,IMACEC no minero,-15.45518696546634,-15.502484470869957,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-07-01,no_minero,IMACEC no minero,-13.156314088362864,-13.653433392460586,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-08-01,no_minero,IMACEC no minero,-12.018710106610374,-11.591417542017483,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-09-01,no_minero,IMACEC no minero,-5.4415880935850485,-10.571022954189548,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-10-01,no_minero,IMACEC no minero,-1.7617207822021141,-4.671553707223432,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-11-01,no_minero,IMACEC no minero,1.0157142703611788,-1.3708297745631441,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-12-01,no_minero,IMACEC no minero,1.3347235420328785,1.1204411256259128,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-01-01,no_minero,IMACEC no minero,-3.350273769976153,1.4065822955779326,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-02-01,no_minero,IMACEC no minero,-1.3854611211324586,-2.795711277443817,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-03-01,no_minero,IMACEC no minero,7.68507855505729,-1.0333368262860145,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-04-01,no_minero,IMACEC no minero,16.734270191563038,7.102648756328015,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-05-01,no_minero,IMACEC no minero,22.13975263630448,15.219485826363236,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-06-01,no_minero,IMACEC no minero,23.407318658335143,20.06803164695368,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-07-01,no_minero,IMACEC no minero,20.76463937480795,21.204998051204615,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-08-01,no_minero,IMACEC no minero,21.657203493350764,18.83459878966014,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-09-01,no_minero,IMACEC no minero,16.849040783117687,19.635200414179295,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-10-01,no_minero,IMACEC no minero,15.655913827209456,15.3224313964761,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-11-01,no_minero,IMACEC no minero,15.7452903795817,14.252234466851373,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-12-01,no_minero,IMACEC no minero,10.477766339800976,14.332402391526587,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-01-01,no_minero,IMACEC no minero,10.22222540329465,9.607600872138773,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-02-01,no_minero,IMACEC no minero,7.808978207744599,9.378388780090848,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-03-01,no_minero,IMACEC no minero,7.994692106551549,7.213782803908553,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-04-01,no_minero,IMACEC no minero,9.085282350398138,7.380362264130825,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-05-01,no_minero,IMACEC no minero,7.123730100359338,8.358587024424542,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-06-01,no_minero,IMACEC no minero,4.404975133900391,6.599137047291126,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-07-01,no_minero,IMACEC no minero,1.2528044069725075,4.160500317898405,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-08-01,no_minero,IMACEC no minero,2.5916980923111455,1.3331034370331716,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-09-01,no_minero,IMACEC no minero,1.1620904191933956,2.534048486550228,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-10-01,no_minero,IMACEC no minero,-2.3643191172496913,1.2517358753378447,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-11-01,no_minero,IMACEC no minero,-2.537906042892557,-1.9113413142374616,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-12-01,no_minero,IMACEC no minero,-1.3300179238098009,-2.0670432652545494,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-01-01,no_minero,IMACEC no minero,0.5845919328884674,-0.9836060417710346,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-02-01,no_minero,IMACEC no minero,0.5722515823792129,0.7337381016340399,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-03-01,no_minero,IMACEC no minero,-0.06153635370935717,0.7226691997371382,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-04-01,no_minero,IMACEC no minero,-0.628578866738827,0.15418157997762796,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-05-01,no_minero,IMACEC no minero,0.765823394874432,-0.35443751827154707,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-06-01,no_minero,IMACEC no minero,-0.15502564733940183,0.89629695860089,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-07-01,no_minero,IMACEC no minero,2.330988389425115,0.07032465720825104,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-08-01,no_minero,IMACEC no minero,-0.48439612663464526,2.300200175462816,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-09-01,no_minero,IMACEC no minero,-0.9565011146409841,-0.22511018642284525,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-10-01,no_minero,IMACEC no minero,3.136077145990246,-0.6485733444069843,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-11-01,no_minero,IMACEC no minero,2.167097326798406,3.0223391826194548,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-12-01,no_minero,IMACEC no minero,0.7938512913761464,2.1531951051746145,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-01-01,no_minero,IMACEC no minero,4.1128471186122395,0.9214370902787812,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-02-01,no_minero,IMACEC no minero,4.628470622877567,3.8984707799094984,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-03-01,no_minero,IMACEC no minero,-0.2650223798154494,4.360968662783196,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-04-01,no_minero,IMACEC no minero,4.2313298983302605,-0.028338913153386852,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-05-01,no_minero,IMACEC no minero,-0.21752102603829204,4.0047460647312265,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-06-01,no_minero,IMACEC no minero,-1.2529263884246133,0.01426829030773566,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-07-01,no_minero,IMACEC no minero,4.6495518840197425,-0.914457386583305,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-08-01,no_minero,IMACEC no minero,1.5667466901213345,4.3798778834954195,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-09-01,no_minero,IMACEC no minero,0.8477262615004033,1.6146996794460309,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-10-01,no_minero,IMACEC no minero,2.9737865888798565,0.9697612248774452,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-11-01,no_minero,IMACEC no minero,2.4453500701363318,2.8767697148720646,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-12-01,no_minero,IMACEC no minero,5.8056759175583394,2.402778965555361,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-01-01,no_minero,IMACEC no minero,3.7667226031889323,5.416884368707649,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-02-01,no_minero,IMACEC no minero,1.2705337021299723,3.5880080987676597,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-03-01,no_minero,IMACEC no minero,4.880608001916276,1.3490060508731934,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-04-01,no_minero,IMACEC no minero,2.692860351031956,4.587127872039722,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-05-01,no_minero,IMACEC no minero,2.506905661515213,2.6247878149517905,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-06-01,no_minero,IMACEC no minero,4.9721635080541615,2.457992373121672,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-07-01,no_minero,IMACEC no minero,2.240705074317506,4.669250248936669,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-08-01,no_minero,IMACEC no minero,1.3299898699509427,2.219218913455409,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-09-01,no_minero,IMACEC no minero,4.257546154405323,1.4023363422844863,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-10-01,no_minero,IMACEC no minero,2.838327035510746,4.028261212569313,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-11-01,no_minero,IMACEC no minero,2.2056769858848746,2.755266804066059,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-12-01,no_minero,IMACEC no minero,2.6444701441954432,2.1877998322708003,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-01-01,no_minero,IMACEC no minero,-0.8432962255164655,2.581383338568202,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-02-01,no_minero,IMACEC no minero,-0.2800518495744586,-0.547032159573603,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-03-01,no_minero,IMACEC no minero,1.306154163844453,-0.04181986948442162,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-04-01,no_minero,IMACEC no minero,1.0301801677423894,1.3809564720499858,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-05-01,no_minero,IMACEC no minero,0.3621820772311546,1.1334165754596257,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-06-01,no_minero,IMACEC no minero,1.579816571679249,0.5342435353063955,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-07-01,no_minero,IMACEC no minero,-0.5656205959393201,1.6264229474893646,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-08-01,no_minero,IMACEC no minero,1.3476391917419006,-0.29796595188000147,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-09-01,no_minero,IMACEC no minero,2.083999127358771,1.418167222558467,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-10-01,no_minero,IMACEC no minero,-0.978024719086712,2.0786586633841897,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-11-01,no_minero,IMACEC no minero,NA,-0.6678793329928686,ar1,AR(1) de referencia,proxy,Nowcast,NA,NA
+2019-01-01,no_minero,IMACEC no minero,2.7341152560787396,2.4095868459777723,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-02-01,no_minero,IMACEC no minero,1.6595585372416455,1.6697087951276546,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-03-01,no_minero,IMACEC no minero,2.0466527540109025,1.5055616425201424,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-04-01,no_minero,IMACEC no minero,1.854854981195575,1.6392879737895991,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-05-01,no_minero,IMACEC no minero,2.3594432769310947,1.1576423894359722,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-06-01,no_minero,IMACEC no minero,1.1635809008067488,-0.3294099424000766,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-07-01,no_minero,IMACEC no minero,3.699210497436334,4.155555354413754,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-08-01,no_minero,IMACEC no minero,3.367958748266986,1.940237577982089,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-09-01,no_minero,IMACEC no minero,3.484051165327595,3.0434464566930233,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-10-01,no_minero,IMACEC no minero,-4.712059303855154,-2.8832105417071325,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-11-01,no_minero,IMACEC no minero,-4.351675091891083,-4.002938101630311,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-12-01,no_minero,IMACEC no minero,1.228133832481304,0.8699648187837796,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-01-01,no_minero,IMACEC no minero,1.0520356730939318,2.219733902860032,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-02-01,no_minero,IMACEC no minero,2.332493148386061,2.4354410729807916,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-03-01,no_minero,IMACEC no minero,-4.6573727980858575,-2.4763333938568843,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-04-01,no_minero,IMACEC no minero,-16.253706219075205,-14.068420230438402,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-05-01,no_minero,IMACEC no minero,-17.51663250266762,-17.8093326610115,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-06-01,no_minero,IMACEC no minero,-15.45518696546634,-15.53054802892373,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-07-01,no_minero,IMACEC no minero,-13.156314088362864,-13.977795941759723,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-08-01,no_minero,IMACEC no minero,-12.018710106610374,-11.560080072344107,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-09-01,no_minero,IMACEC no minero,-5.4415880935850485,-4.478505752446256,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-10-01,no_minero,IMACEC no minero,-1.7617207822021141,-2.1285032284567,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-11-01,no_minero,IMACEC no minero,1.0157142703611788,1.6765448176443147,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-12-01,no_minero,IMACEC no minero,1.3347235420328785,0.2621714714338701,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-01-01,no_minero,IMACEC no minero,-3.350273769976153,-2.938159447778631,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-02-01,no_minero,IMACEC no minero,-1.3854611211324586,-1.4065345023685196,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-03-01,no_minero,IMACEC no minero,7.68507855505729,5.713843779955787,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-04-01,no_minero,IMACEC no minero,16.734270191563038,12.807890605540672,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-05-01,no_minero,IMACEC no minero,22.13975263630448,21.636109208183463,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-06-01,no_minero,IMACEC no minero,23.407318658335143,25.234543064813018,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-07-01,no_minero,IMACEC no minero,20.76463937480795,24.61195687235595,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-08-01,no_minero,IMACEC no minero,21.657203493350764,21.767198730750287,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-09-01,no_minero,IMACEC no minero,16.849040783117687,16.97655018599761,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-10-01,no_minero,IMACEC no minero,15.655913827209456,12.63967769357378,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-11-01,no_minero,IMACEC no minero,15.7452903795817,13.303844367446858,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-12-01,no_minero,IMACEC no minero,10.477766339800976,12.213628066047358,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-01-01,no_minero,IMACEC no minero,10.22222540329465,7.468573860122922,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-02-01,no_minero,IMACEC no minero,7.808978207744599,5.237777747807555,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-03-01,no_minero,IMACEC no minero,7.994692106551549,8.231591741530423,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-04-01,no_minero,IMACEC no minero,9.085282350398138,11.299776474409319,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-05-01,no_minero,IMACEC no minero,7.123730100359338,9.06536372054203,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-06-01,no_minero,IMACEC no minero,4.404975133900391,3.228497455588786,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-07-01,no_minero,IMACEC no minero,1.2528044069725075,-0.27304501862379693,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-08-01,no_minero,IMACEC no minero,2.5916980923111455,1.5580723904153648,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-09-01,no_minero,IMACEC no minero,1.1620904191933956,0.32362534679499233,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-10-01,no_minero,IMACEC no minero,-2.3643191172496913,-0.6539345911457288,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-11-01,no_minero,IMACEC no minero,-2.537906042892557,-0.727549952484613,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-12-01,no_minero,IMACEC no minero,-1.3300179238098009,-1.8012181750825047,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-01-01,no_minero,IMACEC no minero,0.5845919328884674,0.7086721686986246,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-02-01,no_minero,IMACEC no minero,0.5722515823792129,2.42540785389036,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-03-01,no_minero,IMACEC no minero,-0.06153635370935717,1.274925799963537,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-04-01,no_minero,IMACEC no minero,-0.628578866738827,-0.4884505505224208,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-05-01,no_minero,IMACEC no minero,0.765823394874432,0.9818264743918377,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-06-01,no_minero,IMACEC no minero,-0.15502564733940183,1.0061216666119606,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-07-01,no_minero,IMACEC no minero,2.330988389425115,1.1459375349027439,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-08-01,no_minero,IMACEC no minero,-0.48439612663464526,1.0278069908156662,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-09-01,no_minero,IMACEC no minero,-0.9565011146409841,-1.4030972346501214,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-10-01,no_minero,IMACEC no minero,3.136077145990246,1.7925631445745163,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-11-01,no_minero,IMACEC no minero,2.167097326798406,2.1024929082969894,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-12-01,no_minero,IMACEC no minero,0.7938512913761464,2.1973578956324697,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-01-01,no_minero,IMACEC no minero,4.1128471186122395,3.1457363558808225,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-02-01,no_minero,IMACEC no minero,4.628470622877567,4.0679166856614195,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-03-01,no_minero,IMACEC no minero,-0.2650223798154494,-1.3211913418145216,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-04-01,no_minero,IMACEC no minero,4.2313298983302605,4.761949892839782,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-05-01,no_minero,IMACEC no minero,-0.21752102603829204,0.6171186496810036,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-06-01,no_minero,IMACEC no minero,-1.2529263884246133,-1.8188608462952685,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-07-01,no_minero,IMACEC no minero,4.6495518840197425,2.961284103108267,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-08-01,no_minero,IMACEC no minero,1.5667466901213345,2.1952766557238945,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-09-01,no_minero,IMACEC no minero,0.8477262615004033,0.34008788458143546,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-10-01,no_minero,IMACEC no minero,2.9737865888798565,3.1064238881983925,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-11-01,no_minero,IMACEC no minero,2.4453500701363318,2.32168365838953,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-12-01,no_minero,IMACEC no minero,5.8056759175583394,4.216396268304055,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-01-01,no_minero,IMACEC no minero,3.7667226031889323,3.770982486765006,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-02-01,no_minero,IMACEC no minero,1.2705337021299723,0.8340010707446164,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-03-01,no_minero,IMACEC no minero,4.880608001916276,3.5046575712709607,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-04-01,no_minero,IMACEC no minero,2.692860351031956,1.6517375303849975,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-05-01,no_minero,IMACEC no minero,2.506905661515213,1.8313769780101168,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-06-01,no_minero,IMACEC no minero,4.9721635080541615,4.858179175619307,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-07-01,no_minero,IMACEC no minero,2.240705074317506,3.2450303411653154,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-08-01,no_minero,IMACEC no minero,1.3299898699509427,1.2840659132340553,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-09-01,no_minero,IMACEC no minero,4.257546154405323,5.150971735489522,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-10-01,no_minero,IMACEC no minero,2.838327035510746,3.175305912568781,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-11-01,no_minero,IMACEC no minero,2.2056769858848746,2.015470200316082,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-12-01,no_minero,IMACEC no minero,2.6444701441954432,2.9963027985162625,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-01-01,no_minero,IMACEC no minero,-0.8432962255164655,1.4938418191377958,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-02-01,no_minero,IMACEC no minero,-0.2800518495744586,1.343054106208249,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-03-01,no_minero,IMACEC no minero,1.306154163844453,2.4961982502003552,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-04-01,no_minero,IMACEC no minero,1.0301801677423894,1.1427211584437817,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-05-01,no_minero,IMACEC no minero,0.3621820772311546,0.04357885927686947,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-06-01,no_minero,IMACEC no minero,1.579816571679249,2.016193226531345,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-07-01,no_minero,IMACEC no minero,-0.5656205959393201,-0.6529583028855396,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-08-01,no_minero,IMACEC no minero,1.3476391917419006,1.1455516659208016,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-09-01,no_minero,IMACEC no minero,2.083999127358771,2.3332860802169377,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-10-01,no_minero,IMACEC no minero,-0.978024719086712,-0.2603416024092762,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-11-01,no_minero,IMACEC no minero,NA,2.3157475944923,m4,Corte experimental,experimental,Nowcast,NA,NA
+2019-04-01,no_minero,IMACEC no minero,1.854854981195575,2.146775515777096,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-05-01,no_minero,IMACEC no minero,2.3594432769310947,1.8536887574827077,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-06-01,no_minero,IMACEC no minero,1.1635809008067488,2.086983670712524,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-07-01,no_minero,IMACEC no minero,3.699210497436334,1.7926263863111396,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-08-01,no_minero,IMACEC no minero,3.367958748266986,2.4074115583913924,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-09-01,no_minero,IMACEC no minero,3.484051165327595,2.743583382170023,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-10-01,no_minero,IMACEC no minero,-4.712059303855154,3.517073470343638,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-11-01,no_minero,IMACEC no minero,-4.351675091891083,0.7133168699131422,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-12-01,no_minero,IMACEC no minero,1.228133832481304,-1.8598944101395476,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-01-01,no_minero,IMACEC no minero,1.0520356730939318,-2.6118668544216446,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-02-01,no_minero,IMACEC no minero,2.332493148386061,-0.6905018621052825,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-03-01,no_minero,IMACEC no minero,-4.6573727980858575,1.537554217987099,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-04-01,no_minero,IMACEC no minero,-16.253706219075205,-0.4242813255352882,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-05-01,no_minero,IMACEC no minero,-17.51663250266762,-6.1928619562583345,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-06-01,no_minero,IMACEC no minero,-15.45518696546634,-12.809237173276228,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-07-01,no_minero,IMACEC no minero,-13.156314088362864,-16.408508562403053,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-08-01,no_minero,IMACEC no minero,-12.018710106610374,-15.376044518832273,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-09-01,no_minero,IMACEC no minero,-5.4415880935850485,-13.543403720146527,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-10-01,no_minero,IMACEC no minero,-1.7617207822021141,-10.20553742951943,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-11-01,no_minero,IMACEC no minero,1.0157142703611788,-6.407339660799178,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-12-01,no_minero,IMACEC no minero,1.3347235420328785,-2.0625315351419946,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-01-01,no_minero,IMACEC no minero,-3.350273769976153,0.19623901006398103,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-02-01,no_minero,IMACEC no minero,-1.3854611211324586,-0.33327865252736527,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-03-01,no_minero,IMACEC no minero,7.68507855505729,-1.133670449691911,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-04-01,no_minero,IMACEC no minero,16.734270191563038,0.9831145546495595,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-05-01,no_minero,IMACEC no minero,22.13975263630448,7.677962541829291,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-06-01,no_minero,IMACEC no minero,23.407318658335143,15.519700460974937,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-07-01,no_minero,IMACEC no minero,20.76463937480795,20.760447162067553,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-08-01,no_minero,IMACEC no minero,21.657203493350764,22.10390355648252,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-09-01,no_minero,IMACEC no minero,16.849040783117687,21.94305384216462,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-10-01,no_minero,IMACEC no minero,15.655913827209456,19.756961217092133,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-11-01,no_minero,IMACEC no minero,15.7452903795817,18.05405270122597,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-12-01,no_minero,IMACEC no minero,10.477766339800976,16.083414996636282,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-01-01,no_minero,IMACEC no minero,10.22222540329465,13.959656848864043,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-02-01,no_minero,IMACEC no minero,7.808978207744599,12.148427374225776,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-03-01,no_minero,IMACEC no minero,7.994692106551549,9.502989983613409,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-04-01,no_minero,IMACEC no minero,9.085282350398138,8.675298572530266,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-05-01,no_minero,IMACEC no minero,7.123730100359338,8.296317554898094,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-06-01,no_minero,IMACEC no minero,4.404975133900391,8.067901519103009,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-07-01,no_minero,IMACEC no minero,1.2528044069725075,6.871329194885956,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-08-01,no_minero,IMACEC no minero,2.5916980923111455,4.260503213744079,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-09-01,no_minero,IMACEC no minero,1.1620904191933956,2.7498258777280142,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-10-01,no_minero,IMACEC no minero,-2.3643191172496913,1.6688643061590163,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-11-01,no_minero,IMACEC no minero,-2.537906042892557,0.4631564647516166,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-12-01,no_minero,IMACEC no minero,-1.3300179238098009,-1.2467115803162843,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-01-01,no_minero,IMACEC no minero,0.5845919328884674,-2.07741436131735,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-02-01,no_minero,IMACEC no minero,0.5722515823792129,-1.0944440112712968,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-03-01,no_minero,IMACEC no minero,-0.06153635370935717,-0.0577248028473735,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-04-01,no_minero,IMACEC no minero,-0.628578866738827,0.3651023871861077,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-05-01,no_minero,IMACEC no minero,0.765823394874432,-0.03928787935632375,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-06-01,no_minero,IMACEC no minero,-0.15502564733940183,0.02523605814208259,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-07-01,no_minero,IMACEC no minero,2.330988389425115,-0.00592703973459896,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-08-01,no_minero,IMACEC no minero,-0.48439612663464526,0.980595378986715,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-09-01,no_minero,IMACEC no minero,-0.9565011146409841,0.5638555384836893,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-10-01,no_minero,IMACEC no minero,3.136077145990246,0.2966970493831618,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-11-01,no_minero,IMACEC no minero,2.167097326798406,0.5650599682382055,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-12-01,no_minero,IMACEC no minero,0.7938512913761464,1.448891119382556,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-01-01,no_minero,IMACEC no minero,4.1128471186122395,2.0323419213882663,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-02-01,no_minero,IMACEC no minero,4.628470622877567,2.357931912262264,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-03-01,no_minero,IMACEC no minero,-0.2650223798154494,3.1783896776219844,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-04-01,no_minero,IMACEC no minero,4.2313298983302605,2.8254317872247854,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-05-01,no_minero,IMACEC no minero,-0.21752102603829204,2.8649260471307927,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-06-01,no_minero,IMACEC no minero,-1.2529263884246133,1.249595497492173,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-07-01,no_minero,IMACEC no minero,4.6495518840197425,0.9202941612891183,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-08-01,no_minero,IMACEC no minero,1.5667466901213345,1.059701489852279,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-09-01,no_minero,IMACEC no minero,0.8477262615004033,1.6544573952388213,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-10-01,no_minero,IMACEC no minero,2.9737865888798565,2.354674945213827,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-11-01,no_minero,IMACEC no minero,2.4453500701363318,1.7960865135005315,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-12-01,no_minero,IMACEC no minero,5.8056759175583394,2.088954306838864,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-01-01,no_minero,IMACEC no minero,3.7667226031889323,3.7416041921915095,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-02-01,no_minero,IMACEC no minero,1.2705337021299723,4.005916196961201,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-03-01,no_minero,IMACEC no minero,4.880608001916276,3.614310740959082,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-04-01,no_minero,IMACEC no minero,2.692860351031956,3.3059547690783937,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-05-01,no_minero,IMACEC no minero,2.506905661515213,2.948000685026068,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-06-01,no_minero,IMACEC no minero,4.9721635080541615,3.360124671487815,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-07-01,no_minero,IMACEC no minero,2.240705074317506,3.390643173533777,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-08-01,no_minero,IMACEC no minero,1.3299898699509427,3.2399247479622937,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-09-01,no_minero,IMACEC no minero,4.257546154405323,2.8476194841075366,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-10-01,no_minero,IMACEC no minero,2.838327035510746,2.609413699557924,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-11-01,no_minero,IMACEC no minero,2.2056769858848746,2.808621019955671,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-12-01,no_minero,IMACEC no minero,2.6444701441954432,3.1005167252669814,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-01-01,no_minero,IMACEC no minero,-0.8432962255164655,2.562824721863688,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-02-01,no_minero,IMACEC no minero,-0.2800518495744586,1.3356169681879508,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-03-01,no_minero,IMACEC no minero,1.306154163844453,0.5070406897015064,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-04-01,no_minero,IMACEC no minero,1.0301801677423894,0.060935362917842927,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-05-01,no_minero,IMACEC no minero,0.3621820772311546,0.685427494004128,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-06-01,no_minero,IMACEC no minero,1.579816571679249,0.899505469605999,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-07-01,no_minero,IMACEC no minero,-0.5656205959393201,0.9907262722175977,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-08-01,no_minero,IMACEC no minero,1.3476391917419006,0.45879268432369447,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-09-01,no_minero,IMACEC no minero,2.083999127358771,0.7872783891606098,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-10-01,no_minero,IMACEC no minero,-0.978024719086712,0.9553392410537839,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-11-01,no_minero,IMACEC no minero,NA,0.8178712000046532,ma3,Promedio móvil 3 meses,proxy,Nowcast,NA,NA
+2019-01-01,total,IMACEC total,1.9659919484973587,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-02-01,total,IMACEC total,0.4024410183006255,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-03-01,total,IMACEC total,1.347042473024107,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-04-01,total,IMACEC total,1.7820940125048201,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-05-01,total,IMACEC total,1.8589031828119662,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-06-01,total,IMACEC total,0.880313809166644,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-07-01,total,IMACEC total,2.7653306128001987,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-08-01,total,IMACEC total,3.1909427561596093,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-09-01,total,IMACEC total,2.7842901635932282,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-10-01,total,IMACEC total,-4.534436503098838,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-11-01,total,IMACEC total,-4.988669054665129,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-12-01,total,IMACEC total,0.9258849701172522,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-01-01,total,IMACEC total,0.9300521010913165,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-02-01,total,IMACEC total,2.7210597729153907,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-03-01,total,IMACEC total,-4.349724855185732,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-04-01,total,IMACEC total,-15.088301570672291,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-05-01,total,IMACEC total,-15.97711767892427,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-06-01,total,IMACEC total,-13.962357751796306,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-07-01,total,IMACEC total,-11.717591602160715,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-08-01,total,IMACEC total,-11.011337841146728,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-09-01,total,IMACEC total,-4.9506576054560885,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-10-01,total,IMACEC total,-1.3585290872647038,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-11-01,total,IMACEC total,1.012732990849563,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2020-12-01,total,IMACEC total,0.5689922284684901,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-01-01,total,IMACEC total,-3.4287687132994904,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-02-01,total,IMACEC total,-2.1666510508181247,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-03-01,total,IMACEC total,6.6327425250128025,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-04-01,total,IMACEC total,15.285035960989358,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-05-01,total,IMACEC total,19.551829417289813,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-06-01,total,IMACEC total,20.382431879961494,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-07-01,total,IMACEC total,17.42490393209195,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-08-01,total,IMACEC total,17.966595780594965,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-09-01,total,IMACEC total,13.463442930231295,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-10-01,total,IMACEC total,13.261557495479682,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-11-01,total,IMACEC total,13.33203729920507,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2021-12-01,total,IMACEC total,8.751161872273826,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-01-01,total,IMACEC total,7.209596697608389,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-02-01,total,IMACEC total,5.005438687016195,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-03-01,total,IMACEC total,5.669655027882148,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-04-01,total,IMACEC total,5.904856300445971,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-05-01,total,IMACEC total,5.588591818479638,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-06-01,total,IMACEC total,2.7970632563766307,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-07-01,total,IMACEC total,-0.43808421788794627,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-08-01,total,IMACEC total,0.6349071225385083,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-09-01,total,IMACEC total,0.17856372039597446,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-10-01,total,IMACEC total,-1.8790917978623423,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-11-01,total,IMACEC total,-2.866486420366976,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2022-12-01,total,IMACEC total,-1.2635246838221925,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-01-01,total,IMACEC total,1.359126237823327,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-02-01,total,IMACEC total,0.16342433643201648,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-03-01,total,IMACEC total,-1.4905514158231825,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-04-01,total,IMACEC total,-0.497119351657882,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-05-01,total,IMACEC total,-0.599359494821039,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-06-01,total,IMACEC total,0.02746104306026176,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-07-01,total,IMACEC total,2.915341321974929,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-08-01,total,IMACEC total,0.418336336923697,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-09-01,total,IMACEC total,0.9023618496374564,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-10-01,total,IMACEC total,2.3886867770460896,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-11-01,total,IMACEC total,2.281348596189936,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2023-12-01,total,IMACEC total,0.5421059316974342,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-01-01,total,IMACEC total,3.744961609875319,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-02-01,total,IMACEC total,5.836527826096916,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-03-01,total,IMACEC total,1.184659965776258,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-04-01,total,IMACEC total,3.8954766293294307,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-05-01,total,IMACEC total,0.3278935451245246,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-06-01,total,IMACEC total,-0.7129540412657787,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-07-01,total,IMACEC total,4.491494430948828,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-08-01,total,IMACEC total,2.2341186703822347,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-09-01,total,IMACEC total,0.5088925620504003,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-10-01,total,IMACEC total,2.893919855317506,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-11-01,total,IMACEC total,2.431240856349004,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2024-12-01,total,IMACEC total,6.790041427242954,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-01-01,total,IMACEC total,3.3277451570978167,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-02-01,total,IMACEC total,0.31195371691388196,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-03-01,total,IMACEC total,4.927883606216077,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-04-01,total,IMACEC total,3.8776905480138346,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-05-01,total,IMACEC total,3.933046812718355,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-06-01,total,IMACEC total,3.375601478984036,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-07-01,total,IMACEC total,1.5968501075468655,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-08-01,total,IMACEC total,0.2696093831863422,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-09-01,total,IMACEC total,3.2961209339912534,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-10-01,total,IMACEC total,2.0572659006846905,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-11-01,total,IMACEC total,1.3711953861016202,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2025-12-01,total,IMACEC total,1.2666989233431902,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-01-01,total,IMACEC total,-0.9404610854425344,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-02-01,total,IMACEC total,-0.3548233105457599,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-03-01,total,IMACEC total,0.1295548650719125,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-04-01,total,IMACEC total,-0.7703443280394628,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-05-01,total,IMACEC total,-1.3426776588870037,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-06-01,total,IMACEC total,2.3112314047016858,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-07-01,total,IMACEC total,-1.8995453233341064,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-08-01,total,IMACEC total,-1.323334787361241,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-09-01,total,IMACEC total,-0.06213719198756573,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2026-10-01,total,IMACEC total,-1.7423804979246338,NA,actual,IMACEC efectivo,oficial,Efectivo,NA,NA
+2019-02-01,total,IMACEC total,0.4024410183006255,1.9093141180480782,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-03-01,total,IMACEC total,1.347042473024107,0.5302258780472704,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-04-01,total,IMACEC total,1.7820940125048201,1.3633863031655609,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-05-01,total,IMACEC total,1.8589031828119662,1.7471118667560013,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-06-01,total,IMACEC total,0.880313809166644,1.8148593391593955,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-07-01,total,IMACEC total,2.7653306128001987,0.9517207800500914,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-08-01,total,IMACEC total,3.1909427561596093,2.614349387720616,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-09-01,total,IMACEC total,2.7842901635932282,2.989749184665284,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-10-01,total,IMACEC total,-4.534436503098838,2.6310721519295663,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-11-01,total,IMACEC total,-4.988669054665129,-3.8242147740584294,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2019-12-01,total,IMACEC total,0.9258849701172522,-4.22485843586215,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-01-01,total,IMACEC total,0.9300521010913165,0.9919156025764418,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-02-01,total,IMACEC total,2.7210597729153907,0.9955911088934327,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-03-01,total,IMACEC total,-4.349724855185732,2.5753014785793282,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-04-01,total,IMACEC total,-15.088301570672291,-3.66129480995078,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-05-01,total,IMACEC total,-15.97711767892427,-13.13296891832832,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-06-01,total,IMACEC total,-13.962357751796306,-13.916925372026542,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-07-01,total,IMACEC total,-11.717591602160715,-12.139860315643984,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-08-01,total,IMACEC total,-11.011337841146728,-10.159924428218291,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-09-01,total,IMACEC total,-4.9506576054560885,-9.536992205506378,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-10-01,total,IMACEC total,-1.3585290872647038,-4.191331454695646,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-11-01,total,IMACEC total,1.012732990849563,-1.0229906604588068,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2020-12-01,total,IMACEC total,0.5689922284684901,1.068517574246278,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-01-01,total,IMACEC total,-3.4287687132994904,0.6771279142166355,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-02-01,total,IMACEC total,-2.1666510508181247,-2.848990100009529,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-03-01,total,IMACEC total,6.6327425250128025,-1.7357730040967314,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-04-01,total,IMACEC total,15.285035960989358,6.025496530014442,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-05-01,total,IMACEC total,19.551829417289813,13.657020323799705,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-06-01,total,IMACEC total,20.382431879961494,17.42043126517273,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-07-01,total,IMACEC total,17.42490393209195,18.153041931230213,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-08-01,total,IMACEC total,17.966595780594965,15.544433581090056,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-09-01,total,IMACEC total,13.463442930231295,16.022218374375175,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-10-01,total,IMACEC total,13.261557495479682,12.050332957069806,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-11-01,total,IMACEC total,13.33203729920507,11.872265314042425,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2021-12-01,total,IMACEC total,8.751161872273826,11.934430138096488,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-01-01,total,IMACEC total,7.209596697608389,7.893991602848603,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-02-01,total,IMACEC total,5.005438687016195,6.534295309931301,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-03-01,total,IMACEC total,5.669655027882148,4.590176744424261,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-04-01,total,IMACEC total,5.904856300445971,5.176030986082604,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-05-01,total,IMACEC total,5.588591818479638,5.383483971950599,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-06-01,total,IMACEC total,2.7970632563766307,5.1045313523804525,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-07-01,total,IMACEC total,-0.43808421788794627,2.6423383164694147,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-08-01,total,IMACEC total,0.6349071225385083,-0.21113690474721794,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-09-01,total,IMACEC total,0.17856372039597446,0.735266381916836,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-10-01,total,IMACEC total,-1.8790917978623423,0.3327609008721336,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-11-01,total,IMACEC total,-2.866486420366976,-1.4821390633047682,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2022-12-01,total,IMACEC total,-1.2635246838221925,-2.353044056444225,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-01-01,total,IMACEC total,1.359126237823327,-0.9391945697747802,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-02-01,total,IMACEC total,0.16342433643201648,1.3740444644110301,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-03-01,total,IMACEC total,-1.4905514158231825,0.3194076125446953,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-04-01,total,IMACEC total,-0.497119351657882,-1.1394374209807758,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-05-01,total,IMACEC total,-0.599359494821039,-0.2632072640534856,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-06-01,total,IMACEC total,0.02746104306026176,-0.35338544524939186,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-07-01,total,IMACEC total,2.915341321974929,0.19948482951314167,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-08-01,total,IMACEC total,0.418336336923697,2.7466623177964027,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-09-01,total,IMACEC total,0.9023618496374564,0.5442459183035769,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-10-01,total,IMACEC total,2.3886867770460896,0.9711676638970623,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-11-01,total,IMACEC total,2.281348596189936,2.282140775563715,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2023-12-01,total,IMACEC total,0.5421059316974342,2.187466006700781,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-01-01,total,IMACEC total,3.744961609875319,0.6534135759254808,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-02-01,total,IMACEC total,5.836527826096916,3.4784066828907676,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-03-01,total,IMACEC total,1.184659965776258,5.323216670379474,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-04-01,total,IMACEC total,3.8954766293294307,1.2201611598060302,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-05-01,total,IMACEC total,0.3278935451245246,3.6111644263475418,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-06-01,total,IMACEC total,-0.7129540412657787,0.4644732750501933,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-07-01,total,IMACEC total,4.491494430948828,-0.4535784738899459,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-08-01,total,IMACEC total,2.2341186703822347,4.136865972213414,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-09-01,total,IMACEC total,0.5088925620504003,2.1458081150391926,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-10-01,total,IMACEC total,2.893919855317506,0.6241186123867742,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-11-01,total,IMACEC total,2.431240856349004,2.7277680866074614,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2024-12-01,total,IMACEC total,6.790041427242954,2.3196744619933134,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-01-01,total,IMACEC total,3.3277451570978167,6.164237815661814,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-02-01,total,IMACEC total,0.31195371691388196,3.1104120800619945,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-03-01,total,IMACEC total,4.927883606216077,0.45041397630374025,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-04-01,total,IMACEC total,3.8776905480138346,4.521771361639386,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-05-01,total,IMACEC total,3.933046812718355,3.595476689476092,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-06-01,total,IMACEC total,3.375601478984036,3.644302200810584,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-07-01,total,IMACEC total,1.5968501075468655,3.1526224676153274,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-08-01,total,IMACEC total,0.2696093831863422,1.5837224395710496,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-09-01,total,IMACEC total,3.2961209339912534,0.41306529034378114,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-10-01,total,IMACEC total,2.0572659006846905,3.082518780686108,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-11-01,total,IMACEC total,1.3711953861016202,1.9898198640707596,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2025-12-01,total,IMACEC total,1.2666989233431902,1.384689733545516,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-01-01,total,IMACEC total,-0.9404610854425344,1.2925214260547582,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-02-01,total,IMACEC total,-0.3548233105457599,-0.6542449715920899,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-03-01,total,IMACEC total,0.1295548650719125,-0.13769885041216764,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-04-01,total,IMACEC total,-0.7703443280394628,0.28953395205454013,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-05-01,total,IMACEC total,-1.3426776588870037,-0.5041980399375342,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-06-01,total,IMACEC total,2.3112314047016858,-1.0090093324184402,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-07-01,total,IMACEC total,-1.8995453233341064,2.2138233379528973,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-08-01,total,IMACEC total,-1.323334787361241,-1.50017954788375,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-09-01,total,IMACEC total,-0.06213719198756573,-0.9919484704191003,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-10-01,total,IMACEC total,-1.7423804979246338,0.12045710493256805,ar1,AR(1) de referencia,proxy,Ajuste,NA,NA
+2026-11-01,total,IMACEC total,NA,-1.361556521106674,ar1,AR(1) de referencia,proxy,Nowcast,NA,NA
+2019-01-01,total,IMACEC total,1.9659919484973587,2.1807855008344745,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-02-01,total,IMACEC total,0.4024410183006255,1.0922335841816277,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-03-01,total,IMACEC total,1.347042473024107,0.8094240600733987,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-04-01,total,IMACEC total,1.7820940125048201,1.2016279875199647,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-05-01,total,IMACEC total,1.8589031828119662,0.9398381892364244,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-06-01,total,IMACEC total,0.880313809166644,-0.3652082292721951,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-07-01,total,IMACEC total,2.7653306128001987,3.3213061677328657,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-08-01,total,IMACEC total,3.1909427561596093,1.2636864963728347,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-09-01,total,IMACEC total,2.7842901635932282,2.5885060834542624,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-10-01,total,IMACEC total,-4.534436503098838,-2.701210819626689,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-11-01,total,IMACEC total,-4.988669054665129,-3.939931800809755,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2019-12-01,total,IMACEC total,0.9258849701172522,0.2266177996304376,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-01-01,total,IMACEC total,0.9300521010913165,1.7107780771948404,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-02-01,total,IMACEC total,2.7210597729153907,2.995904237898463,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-03-01,total,IMACEC total,-4.349724855185732,-2.3115753721020145,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-04-01,total,IMACEC total,-15.088301570672291,-12.784250108947427,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-05-01,total,IMACEC total,-15.97711767892427,-15.918374176623015,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-06-01,total,IMACEC total,-13.962357751796306,-13.903640136982606,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-07-01,total,IMACEC total,-11.717591602160715,-12.726553414205993,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-08-01,total,IMACEC total,-11.011337841146728,-10.772609507188601,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-09-01,total,IMACEC total,-4.9506576054560885,-4.460057133050813,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-10-01,total,IMACEC total,-1.3585290872647038,-1.9070489480520847,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-11-01,total,IMACEC total,1.012732990849563,1.4039924168935798,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2020-12-01,total,IMACEC total,0.5689922284684901,0.443800290791285,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-01-01,total,IMACEC total,-3.4287687132994904,-2.833907691227412,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-02-01,total,IMACEC total,-2.1666510508181247,-2.6661961320714775,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-03-01,total,IMACEC total,6.6327425250128025,4.773857841305573,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-04-01,total,IMACEC total,15.285035960989358,11.509581781460021,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-05-01,total,IMACEC total,19.551829417289813,18.990333728974132,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-06-01,total,IMACEC total,20.382431879961494,22.20883250033385,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-07-01,total,IMACEC total,17.42490393209195,20.99137352040995,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-08-01,total,IMACEC total,17.966595780594965,18.267039746489935,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-09-01,total,IMACEC total,13.463442930231295,14.126455501066902,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-10-01,total,IMACEC total,13.261557495479682,10.357988992090394,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-11-01,total,IMACEC total,13.33203729920507,10.821572693166061,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2021-12-01,total,IMACEC total,8.751161872273826,10.011810163193607,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-01-01,total,IMACEC total,7.209596697608389,5.361720618313506,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-02-01,total,IMACEC total,5.005438687016195,2.9963593112017928,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-03-01,total,IMACEC total,5.669655027882148,5.646219212355951,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-04-01,total,IMACEC total,5.904856300445971,8.569139888397336,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-05-01,total,IMACEC total,5.588591818479638,6.232858136509404,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-06-01,total,IMACEC total,2.7970632563766307,1.8754656149545041,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-07-01,total,IMACEC total,-0.43808421788794627,-1.6951512285732868,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-08-01,total,IMACEC total,0.6349071225385083,-0.05473542680326836,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-09-01,total,IMACEC total,0.17856372039597446,-0.7954924571516296,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-10-01,total,IMACEC total,-1.8790917978623423,-1.2520877928255973,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-11-01,total,IMACEC total,-2.866486420366976,-1.1697434118804375,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2022-12-01,total,IMACEC total,-1.2635246838221925,-1.9838132097178898,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-01-01,total,IMACEC total,1.359126237823327,0.31705840920181394,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-02-01,total,IMACEC total,0.16342433643201648,2.1194878897888456,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-03-01,total,IMACEC total,-1.4905514158231825,0.8272216743668451,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-04-01,total,IMACEC total,-0.497119351657882,-0.8402496511769475,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-05-01,total,IMACEC total,-0.599359494821039,1.049645008219753,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-06-01,total,IMACEC total,0.02746104306026176,0.7388357631628063,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-07-01,total,IMACEC total,2.915341321974929,1.1582798795825118,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-08-01,total,IMACEC total,0.418336336923697,1.085218815526829,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-09-01,total,IMACEC total,0.9023618496374564,-0.866224683502845,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-10-01,total,IMACEC total,2.3886867770460896,2.314348748939545,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-11-01,total,IMACEC total,2.281348596189936,1.8981543264552216,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2023-12-01,total,IMACEC total,0.5421059316974342,2.5766574555771062,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-01-01,total,IMACEC total,3.744961609875319,2.5805555130275297,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-02-01,total,IMACEC total,5.836527826096916,4.45577769411757,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-03-01,total,IMACEC total,1.184659965776258,-0.42139863952088075,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-04-01,total,IMACEC total,3.8954766293294307,4.446729056790977,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-05-01,total,IMACEC total,0.3278935451245246,0.4638743193819125,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-06-01,total,IMACEC total,-0.7129540412657787,-1.5328696187355093,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-07-01,total,IMACEC total,4.491494430948828,2.4050020559399505,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-08-01,total,IMACEC total,2.2341186703822347,1.7529634324645798,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-09-01,total,IMACEC total,0.5088925620504003,0.5718047144204547,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-10-01,total,IMACEC total,2.893919855317506,2.6247503411041344,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-11-01,total,IMACEC total,2.431240856349004,2.0385778292252255,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2024-12-01,total,IMACEC total,6.790041427242954,3.6750157043001668,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-01-01,total,IMACEC total,3.3277451570978167,3.728061294846927,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-02-01,total,IMACEC total,0.31195371691388196,-0.29440686882904077,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-03-01,total,IMACEC total,4.927883606216077,2.7179036230354208,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-04-01,total,IMACEC total,3.8776905480138346,1.6899553475248057,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-05-01,total,IMACEC total,3.933046812718355,2.1914265038288376,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-06-01,total,IMACEC total,3.375601478984036,4.902287438625894,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-07-01,total,IMACEC total,1.5968501075468655,2.293874653424715,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-08-01,total,IMACEC total,0.2696093831863422,0.774777741763314,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-09-01,total,IMACEC total,3.2961209339912534,4.000723083935907,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-10-01,total,IMACEC total,2.0572659006846905,2.6649202401799443,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-11-01,total,IMACEC total,1.3711953861016202,1.520777600613184,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2025-12-01,total,IMACEC total,1.2666989233431902,2.6312724655462363,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-01-01,total,IMACEC total,-0.9404610854425344,1.1231922310598095,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-02-01,total,IMACEC total,-0.3548233105457599,1.2202112800233422,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-03-01,total,IMACEC total,0.1295548650719125,2.0096097924600733,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-04-01,total,IMACEC total,-0.7703443280394628,0.5968538993450438,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-05-01,total,IMACEC total,-1.3426776588870037,-0.608491765735473,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-06-01,total,IMACEC total,2.3112314047016858,1.1750877471019177,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-07-01,total,IMACEC total,-1.8995453233341064,-0.6094323723307151,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-08-01,total,IMACEC total,-1.323334787361241,0.06349612265175471,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-09-01,total,IMACEC total,-0.06213719198756573,0.9551622532837093,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-10-01,total,IMACEC total,-1.7423804979246338,-1.014668619432208,m4,Corte experimental,experimental,Ajuste,2026-12-23 17:47:47 UTC,2026-10-01
+2026-11-01,total,IMACEC total,NA,1.2670809848952957,m4,Corte experimental,experimental,Nowcast,NA,NA
+2019-04-01,total,IMACEC total,1.7820940125048201,1.2384918132740304,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-05-01,total,IMACEC total,1.8589031828119662,1.1771925012765176,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-06-01,total,IMACEC total,0.880313809166644,1.6626798894469645,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-07-01,total,IMACEC total,2.7653306128001987,1.5071036681611434,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-08-01,total,IMACEC total,3.1909427561596093,1.8348492015929363,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-09-01,total,IMACEC total,2.7842901635932282,2.278862392708817,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-10-01,total,IMACEC total,-4.534436503098838,2.9135211775176786,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-11-01,total,IMACEC total,-4.988669054665129,0.480265472218,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2019-12-01,total,IMACEC total,0.9258849701172522,-2.2462717980569127,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-01-01,total,IMACEC total,0.9300521010913165,-2.8657401958822377,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-02-01,total,IMACEC total,2.7210597729153907,-1.0442439944855202,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-03-01,total,IMACEC total,-4.349724855185732,1.5256656147079866,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-04-01,total,IMACEC total,-15.088301570672291,-0.23287099372634165,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-05-01,total,IMACEC total,-15.97711767892427,-5.572322217647543,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-06-01,total,IMACEC total,-13.962357751796306,-11.805048034927431,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-07-01,total,IMACEC total,-11.717591602160715,-15.00925900046429,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-08-01,total,IMACEC total,-11.011337841146728,-13.885689010960428,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-09-01,total,IMACEC total,-4.9506576054560885,-12.230429065034583,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-10-01,total,IMACEC total,-1.3585290872647038,-9.22652901625451,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-11-01,total,IMACEC total,1.012732990849563,-5.77350817795584,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2020-12-01,total,IMACEC total,0.5689922284684901,-1.7654845672904098,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-01-01,total,IMACEC total,-3.4287687132994904,0.07439871068444977,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-02-01,total,IMACEC total,-2.1666510508181247,-0.6156811646604791,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-03-01,total,IMACEC total,6.6327425250128025,-1.675475845216375,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-04-01,total,IMACEC total,15.285035960989358,0.34577425363172914,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-05-01,total,IMACEC total,19.551829417289813,6.583709145061345,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-06-01,total,IMACEC total,20.382431879961494,13.823202634430658,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-07-01,total,IMACEC total,17.42490393209195,18.40643241941356,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-08-01,total,IMACEC total,17.966595780594965,19.11972174311442,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-09-01,total,IMACEC total,13.463442930231295,18.591310530882804,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-10-01,total,IMACEC total,13.261557495479682,16.284980880972736,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-11-01,total,IMACEC total,13.33203729920507,14.897198735435316,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2021-12-01,total,IMACEC total,8.751161872273826,13.352345908305347,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-01-01,total,IMACEC total,7.209596697608389,11.781585555652859,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-02-01,total,IMACEC total,5.005438687016195,9.764265289695762,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-03-01,total,IMACEC total,5.669655027882148,6.988732418966137,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-04-01,total,IMACEC total,5.904856300445971,5.961563470835578,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-05-01,total,IMACEC total,5.588591818479638,5.526650005114771,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-06-01,total,IMACEC total,2.7970632563766307,5.721034382269252,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-07-01,total,IMACEC total,-0.43808421788794627,4.7635037917674135,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-08-01,total,IMACEC total,0.6349071225385083,2.6491902856561076,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-09-01,total,IMACEC total,0.17856372039597446,0.9979620536757309,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-10-01,total,IMACEC total,-1.8790917978623423,0.12512887501551218,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-11-01,total,IMACEC total,-2.866486420366976,-0.35520698497595316,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2022-12-01,total,IMACEC total,-1.2635246838221925,-1.522338165944448,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-01-01,total,IMACEC total,1.359126237823327,-2.003034300683837,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-02-01,total,IMACEC total,0.16342433643201648,-0.9236282887886138,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-03-01,total,IMACEC total,-1.4905514158231825,0.08634196347771701,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-04-01,total,IMACEC total,-0.497119351657882,0.010666386144053686,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-05-01,total,IMACEC total,-0.599359494821039,-0.608082143683016,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-06-01,total,IMACEC total,0.02746104306026176,-0.8623434207673678,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-07-01,total,IMACEC total,2.915341321974929,-0.3563392678062198,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-08-01,total,IMACEC total,0.418336336923697,0.7811476234047173,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-09-01,total,IMACEC total,0.9023618496374564,1.1203795673196293,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-10-01,total,IMACEC total,2.3886867770460896,1.4120131695120275,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-11-01,total,IMACEC total,2.281348596189936,1.2364616545357476,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2023-12-01,total,IMACEC total,0.5421059316974342,1.8574657409578272,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-01-01,total,IMACEC total,3.744961609875319,1.73738043497782,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-02-01,total,IMACEC total,5.836527826096916,2.1894720459208963,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-03-01,total,IMACEC total,1.184659965776258,3.374531789223223,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-04-01,total,IMACEC total,3.8954766293294307,3.5887164672494976,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-05-01,total,IMACEC total,0.3278935451245246,3.638888140400868,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-06-01,total,IMACEC total,-0.7129540412657787,1.8026767134100712,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-07-01,total,IMACEC total,4.491494430948828,1.1701387110627255,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-08-01,total,IMACEC total,2.2341186703822347,1.368811311602525,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-09-01,total,IMACEC total,0.5088925620504003,2.004219686688428,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-10-01,total,IMACEC total,2.893919855317506,2.411501887793821,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-11-01,total,IMACEC total,2.431240856349004,1.878977029250047,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2024-12-01,total,IMACEC total,6.790041427242954,1.9446844245723034,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-01-01,total,IMACEC total,3.3277451570978167,4.038400712969821,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-02-01,total,IMACEC total,0.31195371691388196,4.183009146896591,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-03-01,total,IMACEC total,4.927883606216077,3.476580100418218,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-04-01,total,IMACEC total,3.8776905480138346,2.855860826742592,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-05-01,total,IMACEC total,3.933046812718355,3.0391759570479313,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-06-01,total,IMACEC total,3.375601478984036,4.246206988982755,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-07-01,total,IMACEC total,1.5968501075468655,3.7287796132387414,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-08-01,total,IMACEC total,0.2696093831863422,2.9684994664164193,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-09-01,total,IMACEC total,3.2961209339912534,1.7473536565724146,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-10-01,total,IMACEC total,2.0572659006846905,1.7208601415748204,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-11-01,total,IMACEC total,1.3711953861016202,1.874332072620762,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2025-12-01,total,IMACEC total,1.2666989233431902,2.241527406925855,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-01-01,total,IMACEC total,-0.9404610854425344,1.5650534033765002,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-02-01,total,IMACEC total,-0.3548233105457599,0.5658110746674253,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-03-01,total,IMACEC total,0.1295548650719125,-0.009528490881701343,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-04-01,total,IMACEC total,-0.7703443280394628,-0.3885765103054606,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-05-01,total,IMACEC total,-1.3426776588870037,-0.3318709245044367,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-06-01,total,IMACEC total,2.3112314047016858,-0.6611557072848514,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-07-01,total,IMACEC total,-1.8995453233341064,0.06606980592507306,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-08-01,total,IMACEC total,-1.323334787361241,-0.31033052583980814,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-09-01,total,IMACEC total,-0.06213719198756573,-0.30388290199788726,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-10-01,total,IMACEC total,-1.7423804979246338,-1.095005767560971,ma3,Promedio móvil 3 meses,proxy,Ajuste,NA,NA
+2026-11-01,total,IMACEC total,NA,-1.0426174924244802,ma3,Promedio móvil 3 meses,proxy,Nowcast,NA,NA
